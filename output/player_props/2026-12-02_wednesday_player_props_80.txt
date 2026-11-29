@@ -3,34 +3,36 @@ I've collated todays Premier League 2+ player stats (80% hit-rates) based on the
 Leave a like if you find these useful.
 
 📊2+ Shots in ≥4/5📊
-- Evanilson (Bournemouth) = 5, 4, 1, 4, 6
-- E. Eze (Arsenal) = 2, 2, 0, 3, 3
-- N. Madueke (Arsenal) = 6, 4, 1, 3, 3
-- D. Gómez (Brighton) = 4, 3, 2, 2, 1
-- Y. Ayari (Brighton) = 2, 4, 1, 3, 4
-- T. Barry (Everton) = 1, 6, 3, 2, 3
-- M. Belloumi (Hull City) = 3, 1, 4, 3, 5
-- A. Isak (Liverpool) = 6, 3, 2, 3, 2
-- A. Allister (Liverpool) = 2, 3, 2, 1, 4
-- E. Haaland (Man City) = 4, 4, 4, 3, 5
-- B. Fernandes (Man Utd) = 0, 4, 6, 2, 3
-- H. Barnes (Newcastle) = 2, 3, 1, 5, 3
+- Alysson (Aston Villa) = 2, 2, 3, 1, 2
+- N. Jackson (Aston Villa) = 3, 1, 2, 2, 3
+- D. Gómez (Brighton) = 5, 4, 3, 2, 2
+- M. Cuyper (Brighton) = 3, 0, 3, 2, 2
+- Y. Ayari (Brighton) = 2, 2, 4, 1, 3
+- T. Barry (Everton) = 2, 1, 6, 3, 2
+- M. Belloumi (Hull City) = 2, 3, 1, 4, 3
+- D. Calvert-Lewin (Leeds) = 2, 6, 3, 2, 0
+- J. Bogle (Leeds) = 3, 3, 3, 0, 2
+- A. Isak (Liverpool) = 3, 6, 3, 2, 3
+- A. Allister (Liverpool) = 4, 2, 3, 2, 1
+- F. Wirtz (Liverpool) = 4, 2, 4, 3, 1
+- R. Ngumoha (Liverpool) = 2, 4, 1, 2, 3
+- E. Haaland (Man City) = 0, 4, 4, 4, 3
+- B. Fernandes (Man Utd) = 5, 4, 6, 2, 3
+- A. Elanga (Newcastle) = 2, 2, 0, 2, 2
 - M. Gibbs-White (Nottm Forest) = 5, 2, 0, 3, 2
-- C. Talbi (Sunderland) = 2, 2, 1, 2, 4
 
 📊2+ Fouls Committed in ≥4/5📊
-- J. Kluivert (Bournemouth) = 2, 2, 2, 5, 0
-- C. Andrés (Brighton) = 3, 2, 1, 2, 2
-- B. Barcola (Liverpool) = 2, 2, 1, 4, 2
-- F. Wirtz (Liverpool) = 2, 2, 2, 1, 3
+- C. Andrés (Brighton) = 3, 3, 2, 1, 2
+- J. Bogle (Leeds) = 2, 4, 3, 1, 2
 - L. Delap (Nottm Forest) = 4, 3, 1, 4, 3
-- T. Hume (Sunderland) = 5, 3, 2, 2, 0
+- T. Hume (Sunderland) = 2, 5, 3, 2, 2
 
 📊2+ Fouls Drawn in ≥4/5📊
-- E. Konsa (Arsenal) = 3, 1, 2, 2, 2
+- B. Kamara (Aston Villa) = 1, 2, 3, 3, 2
+- J. McGinn (Aston Villa) = 3, 3, 0, 2, 5
 - M. Rogers (Chelsea) = 2, 0, 3, 3, 2
 - R. Lavia (Chelsea) = 3, 2, 3, 2, 0
-- Q. Timber (Palace) = 2, 3, 1, 4, 2
-- M. Kerkez (Liverpool) = 2, 3, 0, 3, 2
-- E. Anderson (Man City) = 3, 2, 2, 3, 8
-- L. Hall (Newcastle) = 2, 3, 2, 4, 1
+- M. Kerkez (Liverpool) = 2, 2, 3, 0, 3
+- E. Anderson (Man City) = 0, 3, 2, 2, 3
+- Y. Tielemans (Man Utd) = 3, 3, 2, 2, 1
+- L. Hall (Newcastle) = 3, 2, 3, 2, 4
