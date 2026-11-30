@@ -1,0 +1,38 @@
+As usual I've collated todays Premier League 1+ (100% hit-rates) and 2+ (80% hit-rates) player stats based on their last 5 games.
+
+Leave a like if you find these useful.
+
+📊1+ Fouls Drawn in ≥5/5📊
+- E. Konsa (Arsenal) = 1, 3, 1, 2, 2
+- C. Bassey (Fulham) = 3, 2, 1, 2, 3
+- R. Muniz (Fulham) = 1, 2, 2, 1, 3
+- L. Hall (Newcastle) = 3, 2, 3, 2, 4
+- W. Osula (Newcastle) = 1, 1, 1, 1, 1
+- E. Fée (Sunderland) = 2, 4, 1, 1, 2
+
+📊1+ Fouls Committed in ≥5/5📊
+- J. Garner (Everton) = 2, 3, 1, 1, 3
+- D. Affengruber (Fulham) = 3, 2, 2, 1, 1
+- A. Elanga (Newcastle) = 1, 1, 1, 1, 1
+- N. Sadiki (Sunderland) = 1, 1, 2, 1, 1
+- T. Meunier (Sunderland) = 1, 2, 3, 1, 1
+- T. Hume (Sunderland) = 2, 5, 3, 2, 2
+- S. Tonali (Spurs) = 2, 2, 1, 1, 1
+
+📊2+ Shots in ≥4/5📊
+- N. Madueke (Arsenal) = 3, 6, 4, 1, 3
+- T. Barry (Everton) = 2, 1, 6, 3, 2
+- R. Muniz (Fulham) = 2, 3, 3, 1, 3
+- A. Elanga (Newcastle) = 2, 2, 0, 2, 2
+- D. Solanke (Spurs) = 1, 5, 4, 3, 4
+- O. Marmoush (Spurs) = 1, 2, 4, 3, 2
+
+📊2+ Fouls Committed in ≥4/5📊
+- T. Hume (Sunderland) = 2, 5, 3, 2, 2
+- O. Marmoush (Spurs) = 0, 2, 2, 2, 2
+
+📊2+ Fouls Drawn in ≥4/5📊
+- C. Tzolis (Arsenal) = 2, 5, 2, 0, 2
+- N. Madueke (Arsenal) = 2, 3, 2, 3, 0
+- C. Bassey (Fulham) = 3, 2, 1, 2, 3
+- L. Hall (Newcastle) = 3, 2, 3, 2, 4
