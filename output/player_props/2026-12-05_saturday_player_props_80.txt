@@ -3,38 +3,33 @@ I've collated todays Premier League 2+ player stats (80% hit-rates) based on the
 Leave a like if you find these useful.
 
 📊2+ Shots in ≥4/5📊
-- Alysson (Aston Villa) = 2, 2, 3, 1, 2
-- N. Jackson (Aston Villa) = 3, 1, 2, 2, 3
-- D. Gómez (Brighton) = 5, 4, 3, 2, 2
-- M. Cuyper (Brighton) = 3, 0, 3, 2, 2
-- Y. Ayari (Brighton) = 2, 2, 4, 1, 3
+- N. Jackson (Aston Villa) = 3, 3, 1, 2, 2
+- C. Kostoulas (Brighton) = 2, 3, 0, 4, 4
+- D. Gómez (Brighton) = 3, 5, 4, 3, 2
+- J. Hinshelwood (Brighton) = 2, 3, 0, 3, 2
+- M. Rogers (Chelsea) = 2, 2, 5, 2, 1
 - B. Thomas-Asante (Coventry City) = 6, 3, 2, 1, 3
-- M. Belloumi (Hull City) = 2, 3, 1, 4, 3
+- M. Belloumi (Hull City) = 3, 2, 3, 1, 4
 - J. Enciso (Ipswich Town) = 5, 5, 4, 4, 5
-- D. Calvert-Lewin (Leeds) = 2, 6, 3, 2, 0
-- J. Bogle (Leeds) = 3, 3, 3, 0, 2
-- A. Isak (Liverpool) = 3, 6, 3, 2, 3
-- A. Allister (Liverpool) = 4, 2, 3, 2, 1
-- F. Wirtz (Liverpool) = 4, 2, 4, 3, 1
-- R. Ngumoha (Liverpool) = 2, 4, 1, 2, 3
-- E. Haaland (Man City) = 4, 4, 4, 4, 3
-- B. Fernandes (Man Utd) = 5, 4, 6, 2, 3
-- M. Gibbs-White (Nottm Forest) = 5, 2, 0, 3, 2
+- D. Calvert-Lewin (Leeds) = 0, 2, 6, 3, 2
+- A. Isak (Liverpool) = 1, 3, 6, 3, 2
+- F. Wirtz (Liverpool) = 2, 4, 2, 4, 3
+- E. Haaland (Man City) = 1, 4, 4, 4, 4
+- B. Fernandes (Man Utd) = 3, 5, 4, 6, 2
+- M. Gibbs-White (Nottm Forest) = 2, 5, 2, 0, 3
 
 📊2+ Fouls Committed in ≥4/5📊
-- C. Andrés (Brighton) = 3, 3, 2, 1, 2
+- C. Andrés (Brighton) = 3, 3, 3, 2, 1
 - T. Sakamoto (Coventry City) = 4, 0, 2, 2, 3
 - S. Lukić (Ipswich Town) = 2, 4, 0, 3, 3
-- J. Bogle (Leeds) = 2, 4, 3, 1, 2
-- E. Anderson (Man City) = 2, 1, 2, 4, 2
-- L. Delap (Nottm Forest) = 4, 3, 1, 4, 3
+- L. Delap (Nottm Forest) = 4, 4, 3, 1, 4
 
 📊2+ Fouls Drawn in ≥4/5📊
-- B. Kamara (Aston Villa) = 1, 2, 3, 3, 2
-- J. McGinn (Aston Villa) = 3, 3, 0, 2, 5
-- M. Rogers (Chelsea) = 2, 0, 3, 3, 2
-- R. Lavia (Chelsea) = 3, 2, 3, 2, 0
+- A. Scott (Bournemouth) = 6, 5, 3, 5, 3
+- M. Rogers (Chelsea) = 2, 2, 0, 3, 3
+- R. Lavia (Chelsea) = 0, 3, 2, 3, 2
 - B. Thomas-Asante (Coventry City) = 1, 3, 4, 2, 4
-- M. Kerkez (Liverpool) = 2, 2, 3, 0, 3
-- E. Anderson (Man City) = 2, 3, 2, 2, 3
-- Y. Tielemans (Man Utd) = 3, 3, 2, 2, 1
+- E. Anderson (Man City) = 2, 2, 3, 2, 2
+- E. Fernández (Man City) = 2, 5, 4, 0, 3
+- Y. Tielemans (Man Utd) = 2, 3, 3, 2, 2
+- I. Jesus (Nottm Forest) = 3, 2, 1, 3, 3
