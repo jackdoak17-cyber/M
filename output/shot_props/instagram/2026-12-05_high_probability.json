@@ -1,0 +1,671 @@
+{
+  "version": 1,
+  "channel": "instagram",
+  "format": "carousel",
+  "source": "shot_props",
+  "post_type": "high_probability",
+  "generated_at": "2026-12-04T23:23:40+00:00",
+  "scheduled_for": "2026-12-05",
+  "source_target_date": "2026-12-05",
+  "fixture_dates": [
+    "2026-12-05"
+  ],
+  "title": "\ud83d\udcca Today's High Probability Stats & Odds List \ud83d\udd12",
+  "intro": "Players hitting 1+, 2+ shots and 1+ SOT in 90%+ of recent games (min n=7) with odds >1.30 \u2014 any value here?",
+  "odds_source": "Bet365",
+  "thresholds": {
+    "min_hit_pct": 0.9,
+    "min_odds": 1.3,
+    "min_starts": 7
+  },
+  "counts": {
+    "total_rows": 13,
+    "by_section": {
+      "1+ Shot": 5,
+      "2+ Shots": 3,
+      "1+ SOT": 5
+    }
+  },
+  "sections": {
+    "by_section": {
+      "1+ Shot": [
+        {
+          "id": "19732593:32819168:1+ Shot:1",
+          "player_id": 32819168,
+          "player_name": "Be\u00f1at Turrientes",
+          "team_id": 594,
+          "team_name": "Real Sociedad",
+          "fixture_id": 19732593,
+          "fixture_label": "Villarreal vs Real Sociedad",
+          "league_id": 564,
+          "league_name": "La Liga",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.33,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.33",
+            "summary": "Be\u00f1at Turrientes (Real Sociedad) won in 7/7 @1.33"
+          }
+        },
+        {
+          "id": "19728943:37260515:1+ Shot:1",
+          "player_id": 37260515,
+          "player_name": "Terry Devlin",
+          "team_id": 5,
+          "team_name": "Portsmouth",
+          "fixture_id": 19728943,
+          "fixture_label": "Portsmouth vs West Bromwich Albion",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 12,
+          "sample": 13,
+          "hit_rate": 0.9231,
+          "odds": 1.53,
+          "display": {
+            "rate": "12/13",
+            "odds": "@1.53",
+            "summary": "Terry Devlin (Portsmouth) won in 12/13 @1.53"
+          }
+        },
+        {
+          "id": "19722065:37627036:1+ Shot:1",
+          "player_id": 37627036,
+          "player_name": "Murillo",
+          "team_id": 63,
+          "team_name": "Nottingham Forest",
+          "fixture_id": 19722065,
+          "fixture_label": "Nottingham Forest vs Brighton & Hove Albion",
+          "league_id": 8,
+          "league_name": "Premier League",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.44,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.44",
+            "summary": "Murillo (Nottingham Forest) won in 11/12 @1.44"
+          }
+        },
+        {
+          "id": "19735097:31077:1+ Shot:1",
+          "player_id": 31077,
+          "player_name": "Willi Orb\u00e1n",
+          "team_id": 277,
+          "team_name": "RB Leipzig",
+          "fixture_id": 19735097,
+          "fixture_label": "RB Leipzig vs FSV Mainz 05",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 10,
+          "sample": 11,
+          "hit_rate": 0.9091,
+          "odds": 1.61,
+          "display": {
+            "rate": "10/11",
+            "odds": "@1.61",
+            "summary": "Willi Orb\u00e1n (RB Leipzig) won in 10/11 @1.61"
+          }
+        },
+        {
+          "id": "19728946:4277:1+ Shot:1",
+          "player_id": 4277,
+          "player_name": "Patrick Roberts",
+          "team_id": 12,
+          "team_name": "Birmingham City",
+          "fixture_id": 19728946,
+          "fixture_label": "Charlton Athletic vs Birmingham City",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.36,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.36",
+            "summary": "Patrick Roberts (Birmingham City) won in 9/10 @1.36"
+          }
+        }
+      ],
+      "2+ Shots": [
+        {
+          "id": "19746532:24817079:2+ Shots:2",
+          "player_id": 24817079,
+          "player_name": "Kacper Koz\u0142owski",
+          "team_id": 4192,
+          "team_name": "Gaziantep F.K.",
+          "fixture_id": 19746532,
+          "fixture_label": "Konyaspor vs Gaziantep F.K.",
+          "league_id": 600,
+          "league_name": "Super Lig",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.83,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.83",
+            "summary": "Kacper Koz\u0142owski (Gaziantep F.K.) won in 7/7 @1.83"
+          }
+        },
+        {
+          "id": "19728939:262216:2+ Shots:2",
+          "player_id": 262216,
+          "player_name": "Cyle Larin",
+          "team_id": 65,
+          "team_name": "Southampton",
+          "fixture_id": 19728939,
+          "fixture_label": "Wolverhampton Wanderers vs Southampton",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 10,
+          "sample": 11,
+          "hit_rate": 0.9091,
+          "odds": 1.36,
+          "display": {
+            "rate": "10/11",
+            "odds": "@1.36",
+            "summary": "Cyle Larin (Southampton) won in 10/11 @1.36"
+          }
+        },
+        {
+          "id": "19746532:165701:2+ Shots:2",
+          "player_id": 165701,
+          "player_name": "Deian Sorescu",
+          "team_id": 4192,
+          "team_name": "Gaziantep F.K.",
+          "fixture_id": 19746532,
+          "fixture_label": "Konyaspor vs Gaziantep F.K.",
+          "league_id": 600,
+          "league_name": "Super Lig",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.36,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.36",
+            "summary": "Deian Sorescu (Gaziantep F.K.) won in 9/10 @1.36"
+          }
+        }
+      ],
+      "1+ SOT": [
+        {
+          "id": "19735094:31532:1+ SOT:1",
+          "player_id": 31532,
+          "player_name": "Niclas F\u00fcllkrug",
+          "team_id": 82,
+          "team_name": "Werder Bremen",
+          "fixture_id": 19735094,
+          "fixture_label": "Eintracht Frankfurt vs Werder Bremen",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 11,
+          "hit_rate": 1.0,
+          "odds": 1.4,
+          "display": {
+            "rate": "11/11",
+            "odds": "@1.40",
+            "summary": "Niclas F\u00fcllkrug (Werder Bremen) won in 11/11 @1.40"
+          }
+        },
+        {
+          "id": "19735094:37685381:1+ SOT:1",
+          "player_id": 37685381,
+          "player_name": "Younes Ebnoutalib",
+          "team_id": 366,
+          "team_name": "Eintracht Frankfurt",
+          "fixture_id": 19735094,
+          "fixture_label": "Eintracht Frankfurt vs Werder Bremen",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 9,
+          "sample": 9,
+          "hit_rate": 1.0,
+          "odds": 1.36,
+          "display": {
+            "rate": "9/9",
+            "odds": "@1.36",
+            "summary": "Younes Ebnoutalib (Eintracht Frankfurt) won in 9/9 @1.36"
+          }
+        },
+        {
+          "id": "19728939:262216:1+ SOT:1",
+          "player_id": 262216,
+          "player_name": "Cyle Larin",
+          "team_id": 65,
+          "team_name": "Southampton",
+          "fixture_id": 19728939,
+          "fixture_label": "Wolverhampton Wanderers vs Southampton",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 10,
+          "sample": 11,
+          "hit_rate": 0.9091,
+          "odds": 1.57,
+          "display": {
+            "rate": "10/11",
+            "odds": "@1.57",
+            "summary": "Cyle Larin (Southampton) won in 10/11 @1.57"
+          }
+        },
+        {
+          "id": "19728950:13355:1+ SOT:1",
+          "player_id": 13355,
+          "player_name": "Sam Dalby",
+          "team_id": 16,
+          "team_name": "Bolton Wanderers",
+          "fixture_id": 19728950,
+          "fixture_label": "Bolton Wanderers vs Blackburn Rovers",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 10,
+          "sample": 11,
+          "hit_rate": 0.9091,
+          "odds": 1.53,
+          "display": {
+            "rate": "10/11",
+            "odds": "@1.53",
+            "summary": "Sam Dalby (Bolton Wanderers) won in 10/11 @1.53"
+          }
+        },
+        {
+          "id": "19728939:2951:1+ SOT:1",
+          "player_id": 2951,
+          "player_name": "Adam Armstrong",
+          "team_id": 29,
+          "team_name": "Wolverhampton Wanderers",
+          "fixture_id": 19728939,
+          "fixture_label": "Wolverhampton Wanderers vs Southampton",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.5,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.50",
+            "summary": "Adam Armstrong (Wolverhampton Wanderers) won in 9/10 @1.50"
+          }
+        }
+      ]
+    }
+  },
+  "caption": "\ud83d\udcca Today's High Probability Stats & Odds List \ud83d\udd12\n\nFixtures: Sat 05 Dec 2026\n90%+ HIT RATE \u00b7 ODDS >1.30 \u00b7 MIN N=7\n\nIncluded sections:\n\u2022 1+ Shot: 5\n\u2022 2+ Shots: 3\n\u2022 1+ SOT: 5\n\nStarter-only sample (bench appearances excluded).\nPlayers can appear in multiple sections.\nAll odds Bet365.\n#ShotProps #FootballStats #HighProbability",
+  "slides": [
+    {
+      "slide_type": "cover",
+      "post_badge": "High Probability List",
+      "title_words": {
+        "primary": "HIGH",
+        "accent": "PROBABILITY"
+      },
+      "title": "\ud83d\udcca Today's High Probability Stats & Odds List \ud83d\udd12",
+      "intro": "Players hitting 1+, 2+ shots and 1+ SOT in 90%+ of recent games (min n=7) with odds >1.30 \u2014 any value here?",
+      "threshold_bar": "90%+ HIT RATE \u00b7 ODDS >1.30 \u00b7 MIN N=7",
+      "fixture_window": "Sat 05 Dec 2026",
+      "stats": {
+        "total_players": 13,
+        "stat_types": 3,
+        "hit_rate_threshold_pct": 90
+      },
+      "slide_number": 1,
+      "slide_count": 4
+    },
+    {
+      "slide_type": "section",
+      "section_label": "1+ Shot",
+      "section_page": 1,
+      "section_pages": 1,
+      "rows": [
+        {
+          "id": "19732593:32819168:1+ Shot:1",
+          "player_id": 32819168,
+          "player_name": "Be\u00f1at Turrientes",
+          "team_id": 594,
+          "team_name": "Real Sociedad",
+          "fixture_id": 19732593,
+          "fixture_label": "Villarreal vs Real Sociedad",
+          "league_id": 564,
+          "league_name": "La Liga",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.33,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.33",
+            "summary": "Be\u00f1at Turrientes (Real Sociedad) won in 7/7 @1.33"
+          }
+        },
+        {
+          "id": "19728943:37260515:1+ Shot:1",
+          "player_id": 37260515,
+          "player_name": "Terry Devlin",
+          "team_id": 5,
+          "team_name": "Portsmouth",
+          "fixture_id": 19728943,
+          "fixture_label": "Portsmouth vs West Bromwich Albion",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 12,
+          "sample": 13,
+          "hit_rate": 0.9231,
+          "odds": 1.53,
+          "display": {
+            "rate": "12/13",
+            "odds": "@1.53",
+            "summary": "Terry Devlin (Portsmouth) won in 12/13 @1.53"
+          }
+        },
+        {
+          "id": "19722065:37627036:1+ Shot:1",
+          "player_id": 37627036,
+          "player_name": "Murillo",
+          "team_id": 63,
+          "team_name": "Nottingham Forest",
+          "fixture_id": 19722065,
+          "fixture_label": "Nottingham Forest vs Brighton & Hove Albion",
+          "league_id": 8,
+          "league_name": "Premier League",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.44,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.44",
+            "summary": "Murillo (Nottingham Forest) won in 11/12 @1.44"
+          }
+        },
+        {
+          "id": "19735097:31077:1+ Shot:1",
+          "player_id": 31077,
+          "player_name": "Willi Orb\u00e1n",
+          "team_id": 277,
+          "team_name": "RB Leipzig",
+          "fixture_id": 19735097,
+          "fixture_label": "RB Leipzig vs FSV Mainz 05",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 10,
+          "sample": 11,
+          "hit_rate": 0.9091,
+          "odds": 1.61,
+          "display": {
+            "rate": "10/11",
+            "odds": "@1.61",
+            "summary": "Willi Orb\u00e1n (RB Leipzig) won in 10/11 @1.61"
+          }
+        },
+        {
+          "id": "19728946:4277:1+ Shot:1",
+          "player_id": 4277,
+          "player_name": "Patrick Roberts",
+          "team_id": 12,
+          "team_name": "Birmingham City",
+          "fixture_id": 19728946,
+          "fixture_label": "Charlton Athletic vs Birmingham City",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.36,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.36",
+            "summary": "Patrick Roberts (Birmingham City) won in 9/10 @1.36"
+          }
+        }
+      ],
+      "section_total_rows": 5,
+      "slide_number": 2,
+      "slide_count": 4
+    },
+    {
+      "slide_type": "section",
+      "section_label": "2+ Shots",
+      "section_page": 1,
+      "section_pages": 1,
+      "rows": [
+        {
+          "id": "19746532:24817079:2+ Shots:2",
+          "player_id": 24817079,
+          "player_name": "Kacper Koz\u0142owski",
+          "team_id": 4192,
+          "team_name": "Gaziantep F.K.",
+          "fixture_id": 19746532,
+          "fixture_label": "Konyaspor vs Gaziantep F.K.",
+          "league_id": 600,
+          "league_name": "Super Lig",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.83,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.83",
+            "summary": "Kacper Koz\u0142owski (Gaziantep F.K.) won in 7/7 @1.83"
+          }
+        },
+        {
+          "id": "19728939:262216:2+ Shots:2",
+          "player_id": 262216,
+          "player_name": "Cyle Larin",
+          "team_id": 65,
+          "team_name": "Southampton",
+          "fixture_id": 19728939,
+          "fixture_label": "Wolverhampton Wanderers vs Southampton",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 10,
+          "sample": 11,
+          "hit_rate": 0.9091,
+          "odds": 1.36,
+          "display": {
+            "rate": "10/11",
+            "odds": "@1.36",
+            "summary": "Cyle Larin (Southampton) won in 10/11 @1.36"
+          }
+        },
+        {
+          "id": "19746532:165701:2+ Shots:2",
+          "player_id": 165701,
+          "player_name": "Deian Sorescu",
+          "team_id": 4192,
+          "team_name": "Gaziantep F.K.",
+          "fixture_id": 19746532,
+          "fixture_label": "Konyaspor vs Gaziantep F.K.",
+          "league_id": 600,
+          "league_name": "Super Lig",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.36,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.36",
+            "summary": "Deian Sorescu (Gaziantep F.K.) won in 9/10 @1.36"
+          }
+        }
+      ],
+      "section_total_rows": 3,
+      "slide_number": 3,
+      "slide_count": 4
+    },
+    {
+      "slide_type": "section",
+      "section_label": "1+ SOT",
+      "section_page": 1,
+      "section_pages": 1,
+      "rows": [
+        {
+          "id": "19735094:31532:1+ SOT:1",
+          "player_id": 31532,
+          "player_name": "Niclas F\u00fcllkrug",
+          "team_id": 82,
+          "team_name": "Werder Bremen",
+          "fixture_id": 19735094,
+          "fixture_label": "Eintracht Frankfurt vs Werder Bremen",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 11,
+          "hit_rate": 1.0,
+          "odds": 1.4,
+          "display": {
+            "rate": "11/11",
+            "odds": "@1.40",
+            "summary": "Niclas F\u00fcllkrug (Werder Bremen) won in 11/11 @1.40"
+          }
+        },
+        {
+          "id": "19735094:37685381:1+ SOT:1",
+          "player_id": 37685381,
+          "player_name": "Younes Ebnoutalib",
+          "team_id": 366,
+          "team_name": "Eintracht Frankfurt",
+          "fixture_id": 19735094,
+          "fixture_label": "Eintracht Frankfurt vs Werder Bremen",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 9,
+          "sample": 9,
+          "hit_rate": 1.0,
+          "odds": 1.36,
+          "display": {
+            "rate": "9/9",
+            "odds": "@1.36",
+            "summary": "Younes Ebnoutalib (Eintracht Frankfurt) won in 9/9 @1.36"
+          }
+        },
+        {
+          "id": "19728939:262216:1+ SOT:1",
+          "player_id": 262216,
+          "player_name": "Cyle Larin",
+          "team_id": 65,
+          "team_name": "Southampton",
+          "fixture_id": 19728939,
+          "fixture_label": "Wolverhampton Wanderers vs Southampton",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 10,
+          "sample": 11,
+          "hit_rate": 0.9091,
+          "odds": 1.57,
+          "display": {
+            "rate": "10/11",
+            "odds": "@1.57",
+            "summary": "Cyle Larin (Southampton) won in 10/11 @1.57"
+          }
+        },
+        {
+          "id": "19728950:13355:1+ SOT:1",
+          "player_id": 13355,
+          "player_name": "Sam Dalby",
+          "team_id": 16,
+          "team_name": "Bolton Wanderers",
+          "fixture_id": 19728950,
+          "fixture_label": "Bolton Wanderers vs Blackburn Rovers",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 10,
+          "sample": 11,
+          "hit_rate": 0.9091,
+          "odds": 1.53,
+          "display": {
+            "rate": "10/11",
+            "odds": "@1.53",
+            "summary": "Sam Dalby (Bolton Wanderers) won in 10/11 @1.53"
+          }
+        },
+        {
+          "id": "19728939:2951:1+ SOT:1",
+          "player_id": 2951,
+          "player_name": "Adam Armstrong",
+          "team_id": 29,
+          "team_name": "Wolverhampton Wanderers",
+          "fixture_id": 19728939,
+          "fixture_label": "Wolverhampton Wanderers vs Southampton",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.5,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.50",
+            "summary": "Adam Armstrong (Wolverhampton Wanderers) won in 9/10 @1.50"
+          }
+        }
+      ],
+      "section_total_rows": 5,
+      "slide_number": 4,
+      "slide_count": 4
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "issues": []
+  },
+  "content_fingerprint": "438968619bd735c9ef252d0f16482aa0de593f0b534f1ceceb1eab0e4de39109"
+}
