@@ -4,7 +4,7 @@
   "format": "carousel",
   "source": "shot_props",
   "post_type": "potential_value",
-  "generated_at": "2026-12-04T23:23:40+00:00",
+  "generated_at": "2026-12-05T16:32:31+00:00",
   "scheduled_for": "2026-12-04",
   "source_target_date": "2026-12-05",
   "fixture_dates": [
@@ -20,38 +20,16 @@
     "min_starts": 7
   },
   "counts": {
-    "total_rows": 34,
+    "total_rows": 19,
     "by_section": {
-      "1+ Shot": 15,
-      "2+ Shots": 9,
-      "1+ SOT": 10
+      "1+ Shot": 8,
+      "2+ Shots": 3,
+      "1+ SOT": 8
     }
   },
   "sections": {
     "by_section": {
       "1+ Shot": [
-        {
-          "id": "19728939:2178933:1+ Shot:1",
-          "player_id": 2178933,
-          "player_name": "Keven Schlotterbeck",
-          "team_id": 65,
-          "team_name": "Southampton",
-          "fixture_id": 19728939,
-          "fixture_label": "Wolverhampton Wanderers vs Southampton",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 11,
-          "sample": 13,
-          "hit_rate": 0.8462,
-          "odds": 1.91,
-          "display": {
-            "rate": "11/13",
-            "odds": "@1.91",
-            "summary": "Keven Schlotterbeck (Southampton) won in 11/13 @1.91"
-          }
-        },
         {
           "id": "19713479:260904:1+ Shot:1",
           "player_id": 260904,
@@ -119,28 +97,6 @@
           }
         },
         {
-          "id": "19722723:7346244:1+ Shot:1",
-          "player_id": 7346244,
-          "player_name": "George Stanger",
-          "team_id": 180,
-          "team_name": "Kilmarnock",
-          "fixture_id": 19722723,
-          "fixture_label": "Motherwell vs Kilmarnock",
-          "league_id": 501,
-          "league_name": "Scottish Premiership",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 2.25,
-          "display": {
-            "rate": "6/8",
-            "odds": "@2.25",
-            "summary": "George Stanger (Kilmarnock) won in 6/8 @2.25"
-          }
-        },
-        {
           "id": "19722069:64193:1+ Shot:1",
           "player_id": 64193,
           "player_name": "Sander Berge",
@@ -163,94 +119,6 @@
           }
         },
         {
-          "id": "19728939:37560802:1+ Shot:1",
-          "player_id": 37560802,
-          "player_name": "Nasser Djiga",
-          "team_id": 29,
-          "team_name": "Wolverhampton Wanderers",
-          "fixture_id": 19728939,
-          "fixture_label": "Wolverhampton Wanderers vs Southampton",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 1.83,
-          "display": {
-            "rate": "6/8",
-            "odds": "@1.83",
-            "summary": "Nasser Djiga (Wolverhampton Wanderers) won in 6/8 @1.83"
-          }
-        },
-        {
-          "id": "19728944:37537875:1+ Shot:1",
-          "player_id": 37537875,
-          "player_name": "Callum Doyle",
-          "team_id": 283,
-          "team_name": "Wrexham",
-          "fixture_id": 19728944,
-          "fixture_label": "Norwich City vs Wrexham",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 15,
-          "sample": 20,
-          "hit_rate": 0.75,
-          "odds": 1.83,
-          "display": {
-            "rate": "15/20",
-            "odds": "@1.83",
-            "summary": "Callum Doyle (Wrexham) won in 15/20 @1.83"
-          }
-        },
-        {
-          "id": "19722723:37751592:1+ Shot:1",
-          "player_id": 37751592,
-          "player_name": "Cathal McCarthy",
-          "team_id": 180,
-          "team_name": "Kilmarnock",
-          "fixture_id": 19722723,
-          "fixture_label": "Motherwell vs Kilmarnock",
-          "league_id": 501,
-          "league_name": "Scottish Premiership",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 1.83,
-          "display": {
-            "rate": "6/8",
-            "odds": "@1.83",
-            "summary": "Cathal McCarthy (Kilmarnock) won in 6/8 @1.83"
-          }
-        },
-        {
-          "id": "19728943:37596065:1+ Shot:1",
-          "player_id": 37596065,
-          "player_name": "Harry Whitwell",
-          "team_id": 10,
-          "team_name": "West Bromwich Albion",
-          "fixture_id": 19728943,
-          "fixture_label": "Portsmouth vs West Bromwich Albion",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 1.8,
-          "display": {
-            "rate": "6/8",
-            "odds": "@1.80",
-            "summary": "Harry Whitwell (West Bromwich Albion) won in 6/8 @1.80"
-          }
-        },
-        {
           "id": "19735094:37645238:1+ Shot:1",
           "player_id": 37645238,
           "player_name": "Elias Baum",
@@ -265,11 +133,11 @@
           "hits": 6,
           "sample": 8,
           "hit_rate": 0.75,
-          "odds": 1.8,
+          "odds": 1.83,
           "display": {
             "rate": "6/8",
-            "odds": "@1.80",
-            "summary": "Elias Baum (Eintracht Frankfurt) won in 6/8 @1.80"
+            "odds": "@1.83",
+            "summary": "Elias Baum (Eintracht Frankfurt) won in 6/8 @1.83"
           }
         },
         {
@@ -337,97 +205,9 @@
             "odds": "@1.80",
             "summary": "Antonio R\u00fcdiger (Real Madrid) won in 12/16 @1.80"
           }
-        },
-        {
-          "id": "19728944:9686:1+ Shot:1",
-          "player_id": 9686,
-          "player_name": "Ben Whiteman",
-          "team_id": 283,
-          "team_name": "Wrexham",
-          "fixture_id": 19728944,
-          "fixture_label": "Norwich City vs Wrexham",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 9,
-          "sample": 12,
-          "hit_rate": 0.75,
-          "odds": 1.73,
-          "display": {
-            "rate": "9/12",
-            "odds": "@1.73",
-            "summary": "Ben Whiteman (Wrexham) won in 9/12 @1.73"
-          }
         }
       ],
       "2+ Shots": [
-        {
-          "id": "19728939:37616360:2+ Shots:2",
-          "player_id": 37616360,
-          "player_name": "Kuryu Matsuki",
-          "team_id": 65,
-          "team_name": "Southampton",
-          "fixture_id": 19728939,
-          "fixture_label": "Wolverhampton Wanderers vs Southampton",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 8,
-          "sample": 10,
-          "hit_rate": 0.8,
-          "odds": 2.0,
-          "display": {
-            "rate": "8/10",
-            "odds": "@2.00",
-            "summary": "Kuryu Matsuki (Southampton) won in 8/10 @2.00"
-          }
-        },
-        {
-          "id": "19728939:28912855:2+ Shots:2",
-          "player_id": 28912855,
-          "player_name": "Lewis Dobbin",
-          "team_id": 65,
-          "team_name": "Southampton",
-          "fixture_id": 19728939,
-          "fixture_label": "Wolverhampton Wanderers vs Southampton",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 8,
-          "sample": 10,
-          "hit_rate": 0.8,
-          "odds": 1.83,
-          "display": {
-            "rate": "8/10",
-            "odds": "@1.83",
-            "summary": "Lewis Dobbin (Southampton) won in 8/10 @1.83"
-          }
-        },
-        {
-          "id": "19728949:37592742:2+ Shots:2",
-          "player_id": 37592742,
-          "player_name": "Melker Widell",
-          "team_id": 30,
-          "team_name": "Swansea City",
-          "fixture_id": 19728949,
-          "fixture_label": "Bristol City vs Swansea City",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 7,
-          "sample": 9,
-          "hit_rate": 0.7778,
-          "odds": 2.0,
-          "display": {
-            "rate": "7/9",
-            "odds": "@2.00",
-            "summary": "Melker Widell (Swansea City) won in 7/9 @2.00"
-          }
-        },
         {
           "id": "19713485:13591496:2+ Shots:2",
           "player_id": 13591496,
@@ -443,11 +223,11 @@
           "hits": 7,
           "sample": 9,
           "hit_rate": 0.7778,
-          "odds": 2.0,
+          "odds": 1.91,
           "display": {
             "rate": "7/9",
-            "odds": "@2.00",
-            "summary": "Carlos Augusto (Inter) won in 7/9 @2.00"
+            "odds": "@1.91",
+            "summary": "Carlos Augusto (Inter) won in 7/9 @1.91"
           }
         },
         {
@@ -470,72 +250,6 @@
             "rate": "6/8",
             "odds": "@3.75",
             "summary": "Robin Pr\u00f6pper (FC Twente) won in 6/8 @3.75"
-          }
-        },
-        {
-          "id": "19728943:581003:2+ Shots:2",
-          "player_id": 581003,
-          "player_name": "Jayson Molumby",
-          "team_id": 10,
-          "team_name": "West Bromwich Albion",
-          "fixture_id": 19728943,
-          "fixture_label": "Portsmouth vs West Bromwich Albion",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 2.25,
-          "display": {
-            "rate": "6/8",
-            "odds": "@2.25",
-            "summary": "Jayson Molumby (West Bromwich Albion) won in 6/8 @2.25"
-          }
-        },
-        {
-          "id": "19735097:23707377:2+ Shots:2",
-          "player_id": 23707377,
-          "player_name": "Ransford K\u00f6nigsd\u00f6rffer",
-          "team_id": 794,
-          "team_name": "FSV Mainz 05",
-          "fixture_id": 19735097,
-          "fixture_label": "RB Leipzig vs FSV Mainz 05",
-          "league_id": 82,
-          "league_name": "Bundesliga",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 1.91,
-          "display": {
-            "rate": "6/8",
-            "odds": "@1.91",
-            "summary": "Ransford K\u00f6nigsd\u00f6rffer (FSV Mainz 05) won in 6/8 @1.91"
-          }
-        },
-        {
-          "id": "19746532:24817079:2+ Shots:2",
-          "player_id": 24817079,
-          "player_name": "Kacper Koz\u0142owski",
-          "team_id": 4192,
-          "team_name": "Gaziantep F.K.",
-          "fixture_id": 19746532,
-          "fixture_label": "Konyaspor vs Gaziantep F.K.",
-          "league_id": 600,
-          "league_name": "Super Lig",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 9,
-          "sample": 12,
-          "hit_rate": 0.75,
-          "odds": 1.83,
-          "display": {
-            "rate": "9/12",
-            "odds": "@1.83",
-            "summary": "Kacper Koz\u0142owski (Gaziantep F.K.) won in 9/12 @1.83"
           }
         },
         {
@@ -563,69 +277,25 @@
       ],
       "1+ SOT": [
         {
-          "id": "19732595:37380652:1+ SOT:1",
-          "player_id": 37380652,
-          "player_name": "Iv\u00e1n Romero",
-          "team_id": 3457,
-          "team_name": "Levante",
-          "fixture_id": 19732595,
-          "fixture_label": "Rayo Vallecano vs Levante",
-          "league_id": 564,
-          "league_name": "La Liga",
-          "stat_label": "1+ SOT",
-          "threshold": 1,
-          "hits": 8,
-          "sample": 10,
-          "hit_rate": 0.8,
-          "odds": 1.8,
-          "display": {
-            "rate": "8/10",
-            "odds": "@1.80",
-            "summary": "Iv\u00e1n Romero (Levante) won in 8/10 @1.80"
-          }
-        },
-        {
-          "id": "19728939:28912855:1+ SOT:1",
-          "player_id": 28912855,
-          "player_name": "Lewis Dobbin",
-          "team_id": 65,
-          "team_name": "Southampton",
-          "fixture_id": 19728939,
-          "fixture_label": "Wolverhampton Wanderers vs Southampton",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ SOT",
-          "threshold": 1,
-          "hits": 7,
-          "sample": 9,
-          "hit_rate": 0.7778,
-          "odds": 2.1,
-          "display": {
-            "rate": "7/9",
-            "odds": "@2.10",
-            "summary": "Lewis Dobbin (Southampton) won in 7/9 @2.10"
-          }
-        },
-        {
-          "id": "19722070:496775:1+ SOT:1",
-          "player_id": 496775,
-          "player_name": "Pedro Neto",
-          "team_id": 18,
-          "team_name": "Chelsea",
-          "fixture_id": 19722070,
-          "fixture_label": "Chelsea vs Liverpool",
+          "id": "19722065:37664293:1+ SOT:1",
+          "player_id": 37664293,
+          "player_name": "Charalampos Kostoulas",
+          "team_id": 78,
+          "team_name": "Brighton & Hove Albion",
+          "fixture_id": 19722065,
+          "fixture_label": "Nottingham Forest vs Brighton & Hove Albion",
           "league_id": 8,
           "league_name": "Premier League",
           "stat_label": "1+ SOT",
           "threshold": 1,
-          "hits": 7,
-          "sample": 9,
-          "hit_rate": 0.7778,
-          "odds": 2.0,
+          "hits": 9,
+          "sample": 11,
+          "hit_rate": 0.8182,
+          "odds": 1.73,
           "display": {
-            "rate": "7/9",
-            "odds": "@2.00",
-            "summary": "Pedro Neto (Chelsea) won in 7/9 @2.00"
+            "rate": "9/11",
+            "odds": "@1.73",
+            "summary": "Charalampos Kostoulas (Brighton & Hove Albion) won in 9/11 @1.73"
           }
         },
         {
@@ -651,28 +321,6 @@
           }
         },
         {
-          "id": "19713482:23269660:1+ SOT:1",
-          "player_id": 23269660,
-          "player_name": "Charles De Ketelaere",
-          "team_id": 708,
-          "team_name": "Atalanta",
-          "fixture_id": 19713482,
-          "fixture_label": "Lazio vs Atalanta",
-          "league_id": 384,
-          "league_name": "Serie A",
-          "stat_label": "1+ SOT",
-          "threshold": 1,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 2.0,
-          "display": {
-            "rate": "6/8",
-            "odds": "@2.00",
-            "summary": "Charles De Ketelaere (Atalanta) won in 6/8 @2.00"
-          }
-        },
-        {
           "id": "19722065:37563876:1+ SOT:1",
           "player_id": 37563876,
           "player_name": "Diego G\u00f3mez",
@@ -687,11 +335,11 @@
           "hits": 6,
           "sample": 8,
           "hit_rate": 0.75,
-          "odds": 1.83,
+          "odds": 1.91,
           "display": {
             "rate": "6/8",
-            "odds": "@1.83",
-            "summary": "Diego G\u00f3mez (Brighton & Hove Albion) won in 6/8 @1.83"
+            "odds": "@1.91",
+            "summary": "Diego G\u00f3mez (Brighton & Hove Albion) won in 6/8 @1.91"
           }
         },
         {
@@ -761,6 +409,28 @@
           }
         },
         {
+          "id": "19713482:23269660:1+ SOT:1",
+          "player_id": 23269660,
+          "player_name": "Charles De Ketelaere",
+          "team_id": 708,
+          "team_name": "Atalanta",
+          "fixture_id": 19713482,
+          "fixture_label": "Lazio vs Atalanta",
+          "league_id": 384,
+          "league_name": "Serie A",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 6,
+          "sample": 8,
+          "hit_rate": 0.75,
+          "odds": 1.73,
+          "display": {
+            "rate": "6/8",
+            "odds": "@1.73",
+            "summary": "Charles De Ketelaere (Atalanta) won in 6/8 @1.73"
+          }
+        },
+        {
           "id": "19715524:37644042:1+ SOT:1",
           "player_id": 37644042,
           "player_name": "Path\u00e9 Mboup",
@@ -785,7 +455,7 @@
       ]
     }
   },
-  "caption": "Fixtures: Sat 05 Dec - Sun 06 Dec 2026\n75%+ HIT RATE \u00b7 ODDS >1.72 \u00b7 MIN N=7\n\nIncluded sections:\n\u2022 1+ Shot: 15\n\u2022 2+ Shots: 9\n\u2022 1+ SOT: 10\n\nStarter-only sample (bench appearances excluded).\nPlayers can appear in multiple sections.\nAll odds Bet365.\n#ShotProps #FootballStats #BettingValue",
+  "caption": "Fixtures: Sat 05 Dec - Sun 06 Dec 2026\n75%+ HIT RATE \u00b7 ODDS >1.72 \u00b7 MIN N=7\n\nIncluded sections:\n\u2022 1+ Shot: 8\n\u2022 2+ Shots: 3\n\u2022 1+ SOT: 8\n\nStarter-only sample (bench appearances excluded).\nPlayers can appear in multiple sections.\nAll odds Bet365.\n#ShotProps #FootballStats #BettingValue",
   "slides": [
     {
       "slide_type": "cover",
@@ -799,41 +469,19 @@
       "threshold_bar": "75%+ HIT RATE \u00b7 ODDS >1.72 \u00b7 MIN N=7",
       "fixture_window": "Sat 05 Dec - Sun 06 Dec 2026",
       "stats": {
-        "total_players": 34,
+        "total_players": 19,
         "stat_types": 3,
         "hit_rate_threshold_pct": 75
       },
       "slide_number": 1,
-      "slide_count": 5
+      "slide_count": 4
     },
     {
       "slide_type": "section",
       "section_label": "1+ Shot",
       "section_page": 1,
-      "section_pages": 2,
+      "section_pages": 1,
       "rows": [
-        {
-          "id": "19728939:2178933:1+ Shot:1",
-          "player_id": 2178933,
-          "player_name": "Keven Schlotterbeck",
-          "team_id": 65,
-          "team_name": "Southampton",
-          "fixture_id": 19728939,
-          "fixture_label": "Wolverhampton Wanderers vs Southampton",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 11,
-          "sample": 13,
-          "hit_rate": 0.8462,
-          "odds": 1.91,
-          "display": {
-            "rate": "11/13",
-            "odds": "@1.91",
-            "summary": "Keven Schlotterbeck (Southampton) won in 11/13 @1.91"
-          }
-        },
         {
           "id": "19713479:260904:1+ Shot:1",
           "player_id": 260904,
@@ -901,28 +549,6 @@
           }
         },
         {
-          "id": "19722723:7346244:1+ Shot:1",
-          "player_id": 7346244,
-          "player_name": "George Stanger",
-          "team_id": 180,
-          "team_name": "Kilmarnock",
-          "fixture_id": 19722723,
-          "fixture_label": "Motherwell vs Kilmarnock",
-          "league_id": 501,
-          "league_name": "Scottish Premiership",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 2.25,
-          "display": {
-            "rate": "6/8",
-            "odds": "@2.25",
-            "summary": "George Stanger (Kilmarnock) won in 6/8 @2.25"
-          }
-        },
-        {
           "id": "19722069:64193:1+ Shot:1",
           "player_id": 64193,
           "player_name": "Sander Berge",
@@ -945,94 +571,6 @@
           }
         },
         {
-          "id": "19728939:37560802:1+ Shot:1",
-          "player_id": 37560802,
-          "player_name": "Nasser Djiga",
-          "team_id": 29,
-          "team_name": "Wolverhampton Wanderers",
-          "fixture_id": 19728939,
-          "fixture_label": "Wolverhampton Wanderers vs Southampton",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 1.83,
-          "display": {
-            "rate": "6/8",
-            "odds": "@1.83",
-            "summary": "Nasser Djiga (Wolverhampton Wanderers) won in 6/8 @1.83"
-          }
-        },
-        {
-          "id": "19728944:37537875:1+ Shot:1",
-          "player_id": 37537875,
-          "player_name": "Callum Doyle",
-          "team_id": 283,
-          "team_name": "Wrexham",
-          "fixture_id": 19728944,
-          "fixture_label": "Norwich City vs Wrexham",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 15,
-          "sample": 20,
-          "hit_rate": 0.75,
-          "odds": 1.83,
-          "display": {
-            "rate": "15/20",
-            "odds": "@1.83",
-            "summary": "Callum Doyle (Wrexham) won in 15/20 @1.83"
-          }
-        },
-        {
-          "id": "19722723:37751592:1+ Shot:1",
-          "player_id": 37751592,
-          "player_name": "Cathal McCarthy",
-          "team_id": 180,
-          "team_name": "Kilmarnock",
-          "fixture_id": 19722723,
-          "fixture_label": "Motherwell vs Kilmarnock",
-          "league_id": 501,
-          "league_name": "Scottish Premiership",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 1.83,
-          "display": {
-            "rate": "6/8",
-            "odds": "@1.83",
-            "summary": "Cathal McCarthy (Kilmarnock) won in 6/8 @1.83"
-          }
-        },
-        {
-          "id": "19728943:37596065:1+ Shot:1",
-          "player_id": 37596065,
-          "player_name": "Harry Whitwell",
-          "team_id": 10,
-          "team_name": "West Bromwich Albion",
-          "fixture_id": 19728943,
-          "fixture_label": "Portsmouth vs West Bromwich Albion",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 1.8,
-          "display": {
-            "rate": "6/8",
-            "odds": "@1.80",
-            "summary": "Harry Whitwell (West Bromwich Albion) won in 6/8 @1.80"
-          }
-        },
-        {
           "id": "19735094:37645238:1+ Shot:1",
           "player_id": 37645238,
           "player_name": "Elias Baum",
@@ -1047,11 +585,11 @@
           "hits": 6,
           "sample": 8,
           "hit_rate": 0.75,
-          "odds": 1.8,
+          "odds": 1.83,
           "display": {
             "rate": "6/8",
-            "odds": "@1.80",
-            "summary": "Elias Baum (Eintracht Frankfurt) won in 6/8 @1.80"
+            "odds": "@1.83",
+            "summary": "Elias Baum (Eintracht Frankfurt) won in 6/8 @1.83"
           }
         },
         {
@@ -1075,18 +613,7 @@
             "odds": "@1.80",
             "summary": "Nick Verschuren (Sparta Rotterdam) won in 9/12 @1.80"
           }
-        }
-      ],
-      "section_total_rows": 15,
-      "slide_number": 2,
-      "slide_count": 5
-    },
-    {
-      "slide_type": "section",
-      "section_label": "1+ Shot",
-      "section_page": 2,
-      "section_pages": 2,
-      "rows": [
+        },
         {
           "id": "19714571:37614429:1+ Shot:1",
           "player_id": 37614429,
@@ -1130,33 +657,11 @@
             "odds": "@1.80",
             "summary": "Antonio R\u00fcdiger (Real Madrid) won in 12/16 @1.80"
           }
-        },
-        {
-          "id": "19728944:9686:1+ Shot:1",
-          "player_id": 9686,
-          "player_name": "Ben Whiteman",
-          "team_id": 283,
-          "team_name": "Wrexham",
-          "fixture_id": 19728944,
-          "fixture_label": "Norwich City vs Wrexham",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ Shot",
-          "threshold": 1,
-          "hits": 9,
-          "sample": 12,
-          "hit_rate": 0.75,
-          "odds": 1.73,
-          "display": {
-            "rate": "9/12",
-            "odds": "@1.73",
-            "summary": "Ben Whiteman (Wrexham) won in 9/12 @1.73"
-          }
         }
       ],
-      "section_total_rows": 15,
-      "slide_number": 3,
-      "slide_count": 5
+      "section_total_rows": 8,
+      "slide_number": 2,
+      "slide_count": 4
     },
     {
       "slide_type": "section",
@@ -1164,72 +669,6 @@
       "section_page": 1,
       "section_pages": 1,
       "rows": [
-        {
-          "id": "19728939:37616360:2+ Shots:2",
-          "player_id": 37616360,
-          "player_name": "Kuryu Matsuki",
-          "team_id": 65,
-          "team_name": "Southampton",
-          "fixture_id": 19728939,
-          "fixture_label": "Wolverhampton Wanderers vs Southampton",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 8,
-          "sample": 10,
-          "hit_rate": 0.8,
-          "odds": 2.0,
-          "display": {
-            "rate": "8/10",
-            "odds": "@2.00",
-            "summary": "Kuryu Matsuki (Southampton) won in 8/10 @2.00"
-          }
-        },
-        {
-          "id": "19728939:28912855:2+ Shots:2",
-          "player_id": 28912855,
-          "player_name": "Lewis Dobbin",
-          "team_id": 65,
-          "team_name": "Southampton",
-          "fixture_id": 19728939,
-          "fixture_label": "Wolverhampton Wanderers vs Southampton",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 8,
-          "sample": 10,
-          "hit_rate": 0.8,
-          "odds": 1.83,
-          "display": {
-            "rate": "8/10",
-            "odds": "@1.83",
-            "summary": "Lewis Dobbin (Southampton) won in 8/10 @1.83"
-          }
-        },
-        {
-          "id": "19728949:37592742:2+ Shots:2",
-          "player_id": 37592742,
-          "player_name": "Melker Widell",
-          "team_id": 30,
-          "team_name": "Swansea City",
-          "fixture_id": 19728949,
-          "fixture_label": "Bristol City vs Swansea City",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 7,
-          "sample": 9,
-          "hit_rate": 0.7778,
-          "odds": 2.0,
-          "display": {
-            "rate": "7/9",
-            "odds": "@2.00",
-            "summary": "Melker Widell (Swansea City) won in 7/9 @2.00"
-          }
-        },
         {
           "id": "19713485:13591496:2+ Shots:2",
           "player_id": 13591496,
@@ -1245,11 +684,11 @@
           "hits": 7,
           "sample": 9,
           "hit_rate": 0.7778,
-          "odds": 2.0,
+          "odds": 1.91,
           "display": {
             "rate": "7/9",
-            "odds": "@2.00",
-            "summary": "Carlos Augusto (Inter) won in 7/9 @2.00"
+            "odds": "@1.91",
+            "summary": "Carlos Augusto (Inter) won in 7/9 @1.91"
           }
         },
         {
@@ -1275,72 +714,6 @@
           }
         },
         {
-          "id": "19728943:581003:2+ Shots:2",
-          "player_id": 581003,
-          "player_name": "Jayson Molumby",
-          "team_id": 10,
-          "team_name": "West Bromwich Albion",
-          "fixture_id": 19728943,
-          "fixture_label": "Portsmouth vs West Bromwich Albion",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 2.25,
-          "display": {
-            "rate": "6/8",
-            "odds": "@2.25",
-            "summary": "Jayson Molumby (West Bromwich Albion) won in 6/8 @2.25"
-          }
-        },
-        {
-          "id": "19735097:23707377:2+ Shots:2",
-          "player_id": 23707377,
-          "player_name": "Ransford K\u00f6nigsd\u00f6rffer",
-          "team_id": 794,
-          "team_name": "FSV Mainz 05",
-          "fixture_id": 19735097,
-          "fixture_label": "RB Leipzig vs FSV Mainz 05",
-          "league_id": 82,
-          "league_name": "Bundesliga",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 1.91,
-          "display": {
-            "rate": "6/8",
-            "odds": "@1.91",
-            "summary": "Ransford K\u00f6nigsd\u00f6rffer (FSV Mainz 05) won in 6/8 @1.91"
-          }
-        },
-        {
-          "id": "19746532:24817079:2+ Shots:2",
-          "player_id": 24817079,
-          "player_name": "Kacper Koz\u0142owski",
-          "team_id": 4192,
-          "team_name": "Gaziantep F.K.",
-          "fixture_id": 19746532,
-          "fixture_label": "Konyaspor vs Gaziantep F.K.",
-          "league_id": 600,
-          "league_name": "Super Lig",
-          "stat_label": "2+ Shots",
-          "threshold": 2,
-          "hits": 9,
-          "sample": 12,
-          "hit_rate": 0.75,
-          "odds": 1.83,
-          "display": {
-            "rate": "9/12",
-            "odds": "@1.83",
-            "summary": "Kacper Koz\u0142owski (Gaziantep F.K.) won in 9/12 @1.83"
-          }
-        },
-        {
           "id": "19714574:37688207:2+ Shots:2",
           "player_id": 37688207,
           "player_name": "Aymen Sliti",
@@ -1363,9 +736,9 @@
           }
         }
       ],
-      "section_total_rows": 9,
-      "slide_number": 4,
-      "slide_count": 5
+      "section_total_rows": 3,
+      "slide_number": 3,
+      "slide_count": 4
     },
     {
       "slide_type": "section",
@@ -1374,69 +747,25 @@
       "section_pages": 1,
       "rows": [
         {
-          "id": "19732595:37380652:1+ SOT:1",
-          "player_id": 37380652,
-          "player_name": "Iv\u00e1n Romero",
-          "team_id": 3457,
-          "team_name": "Levante",
-          "fixture_id": 19732595,
-          "fixture_label": "Rayo Vallecano vs Levante",
-          "league_id": 564,
-          "league_name": "La Liga",
-          "stat_label": "1+ SOT",
-          "threshold": 1,
-          "hits": 8,
-          "sample": 10,
-          "hit_rate": 0.8,
-          "odds": 1.8,
-          "display": {
-            "rate": "8/10",
-            "odds": "@1.80",
-            "summary": "Iv\u00e1n Romero (Levante) won in 8/10 @1.80"
-          }
-        },
-        {
-          "id": "19728939:28912855:1+ SOT:1",
-          "player_id": 28912855,
-          "player_name": "Lewis Dobbin",
-          "team_id": 65,
-          "team_name": "Southampton",
-          "fixture_id": 19728939,
-          "fixture_label": "Wolverhampton Wanderers vs Southampton",
-          "league_id": 9,
-          "league_name": "Championship",
-          "stat_label": "1+ SOT",
-          "threshold": 1,
-          "hits": 7,
-          "sample": 9,
-          "hit_rate": 0.7778,
-          "odds": 2.1,
-          "display": {
-            "rate": "7/9",
-            "odds": "@2.10",
-            "summary": "Lewis Dobbin (Southampton) won in 7/9 @2.10"
-          }
-        },
-        {
-          "id": "19722070:496775:1+ SOT:1",
-          "player_id": 496775,
-          "player_name": "Pedro Neto",
-          "team_id": 18,
-          "team_name": "Chelsea",
-          "fixture_id": 19722070,
-          "fixture_label": "Chelsea vs Liverpool",
+          "id": "19722065:37664293:1+ SOT:1",
+          "player_id": 37664293,
+          "player_name": "Charalampos Kostoulas",
+          "team_id": 78,
+          "team_name": "Brighton & Hove Albion",
+          "fixture_id": 19722065,
+          "fixture_label": "Nottingham Forest vs Brighton & Hove Albion",
           "league_id": 8,
           "league_name": "Premier League",
           "stat_label": "1+ SOT",
           "threshold": 1,
-          "hits": 7,
-          "sample": 9,
-          "hit_rate": 0.7778,
-          "odds": 2.0,
+          "hits": 9,
+          "sample": 11,
+          "hit_rate": 0.8182,
+          "odds": 1.73,
           "display": {
-            "rate": "7/9",
-            "odds": "@2.00",
-            "summary": "Pedro Neto (Chelsea) won in 7/9 @2.00"
+            "rate": "9/11",
+            "odds": "@1.73",
+            "summary": "Charalampos Kostoulas (Brighton & Hove Albion) won in 9/11 @1.73"
           }
         },
         {
@@ -1462,28 +791,6 @@
           }
         },
         {
-          "id": "19713482:23269660:1+ SOT:1",
-          "player_id": 23269660,
-          "player_name": "Charles De Ketelaere",
-          "team_id": 708,
-          "team_name": "Atalanta",
-          "fixture_id": 19713482,
-          "fixture_label": "Lazio vs Atalanta",
-          "league_id": 384,
-          "league_name": "Serie A",
-          "stat_label": "1+ SOT",
-          "threshold": 1,
-          "hits": 6,
-          "sample": 8,
-          "hit_rate": 0.75,
-          "odds": 2.0,
-          "display": {
-            "rate": "6/8",
-            "odds": "@2.00",
-            "summary": "Charles De Ketelaere (Atalanta) won in 6/8 @2.00"
-          }
-        },
-        {
           "id": "19722065:37563876:1+ SOT:1",
           "player_id": 37563876,
           "player_name": "Diego G\u00f3mez",
@@ -1498,11 +805,11 @@
           "hits": 6,
           "sample": 8,
           "hit_rate": 0.75,
-          "odds": 1.83,
+          "odds": 1.91,
           "display": {
             "rate": "6/8",
-            "odds": "@1.83",
-            "summary": "Diego G\u00f3mez (Brighton & Hove Albion) won in 6/8 @1.83"
+            "odds": "@1.91",
+            "summary": "Diego G\u00f3mez (Brighton & Hove Albion) won in 6/8 @1.91"
           }
         },
         {
@@ -1572,6 +879,28 @@
           }
         },
         {
+          "id": "19713482:23269660:1+ SOT:1",
+          "player_id": 23269660,
+          "player_name": "Charles De Ketelaere",
+          "team_id": 708,
+          "team_name": "Atalanta",
+          "fixture_id": 19713482,
+          "fixture_label": "Lazio vs Atalanta",
+          "league_id": 384,
+          "league_name": "Serie A",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 6,
+          "sample": 8,
+          "hit_rate": 0.75,
+          "odds": 1.73,
+          "display": {
+            "rate": "6/8",
+            "odds": "@1.73",
+            "summary": "Charles De Ketelaere (Atalanta) won in 6/8 @1.73"
+          }
+        },
+        {
           "id": "19715524:37644042:1+ SOT:1",
           "player_id": 37644042,
           "player_name": "Path\u00e9 Mboup",
@@ -1594,14 +923,14 @@
           }
         }
       ],
-      "section_total_rows": 10,
-      "slide_number": 5,
-      "slide_count": 5
+      "section_total_rows": 8,
+      "slide_number": 4,
+      "slide_count": 4
     }
   ],
   "verification": {
     "ok": true,
     "issues": []
   },
-  "content_fingerprint": "0a7ec9c53ba503c5a542fdb71edefd16c4f72a1e20b238c603dcea6ae09ed2bf"
+  "content_fingerprint": "d632c38e1716b58e4ccb842dde30c913e740a327067c82e3c57620b253910c20"
 }
