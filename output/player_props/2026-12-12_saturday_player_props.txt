@@ -10,7 +10,7 @@ Leave a like if you find these useful.
 
 📊1+ Fouls Drawn in ≥5/5📊
 - D. Ouattara (Brentford) = 2, 3, 5, 1, 1
-- C. Bassey (Fulham) = 2, 3, 3, 2, 1
+- C. Bassey (Fulham) = 3, 3, 3, 2, 1
 - J. Bogle (Leeds) = 4, 1, 1, 3, 1
 - E. Anderson (Man City) = 2, 2, 2, 3, 2
 - W. Osula (Newcastle) = 3, 2, 1, 1, 1
@@ -26,14 +26,14 @@ Leave a like if you find these useful.
 
 📊2+ Shots in ≥4/5📊
 - K. Lewis-Potter (Brentford) = 3, 3, 2, 7, 1
-- M. Rogers (Chelsea) = 2, 2, 2, 5, 2
-- R. Muniz (Fulham) = 2, 1, 2, 3, 3
+- M. Rogers (Chelsea) = 4, 2, 2, 5, 2
+- R. Muniz (Fulham) = 3, 1, 2, 3, 3
 - J. Enciso (Ipswich Town) = 0, 5, 5, 4, 4
 - D. Calvert-Lewin (Leeds) = 4, 0, 2, 6, 3
 - A. Allister (Liverpool) = 0, 4, 2, 3, 2
 - F. Wirtz (Liverpool) = 1, 2, 4, 2, 4
 - E. Fernández (Man City) = 3, 1, 3, 2, 2
-- H. Barnes (Newcastle) = 2, 5, 1, 2, 3
+- H. Barnes (Newcastle) = 4, 5, 1, 2, 3
 - J. Willock (Newcastle) = 2, 2, 0, 4, 2
 
 📊2+ Fouls Committed in ≥4/5📊
@@ -41,7 +41,7 @@ Leave a like if you find these useful.
 
 📊2+ Fouls Drawn in ≥4/5📊
 - R. Lavia (Chelsea) = 6, 0, 3, 2, 3
-- C. Bassey (Fulham) = 2, 3, 3, 2, 1
+- C. Bassey (Fulham) = 3, 3, 3, 2, 1
 - M. Kerkez (Liverpool) = 2, 2, 2, 3, 0
 - E. Anderson (Man City) = 2, 2, 2, 3, 2
 - L. Hall (Newcastle) = 2, 0, 3, 2, 3
