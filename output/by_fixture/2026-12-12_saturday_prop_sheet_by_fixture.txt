@@ -2,6 +2,27 @@ Todays Premier League stat list by fixture. All data driven based on recent form
 
 If you find this useful please leave a like and remember to bookmark 🔖
 
+⚪ Fulham vs Brentford 🔴 - 3:00pm
+
+K. Lewis-Potter 1+ shots (won in 18/20)
+R. Muniz SOT (won in 5/6)
+S. Charles 1+ foul committed (won in 7/8)
+R. Muniz 1+ foul committed (won in 6/7)
+J. Anthony 1+ foul committed (won in 5/6)
+D. Affengruber 1+ foul committed (won in 9/11)
+T. Castagne 1+ foul committed (won in 9/11)
+C. Bassey 1+ foul committed (won in 12/15)
+I. Thiago 1+ foul committed (won in 8/10)
+C. Bassey 1+ foul won (won in 18/20)
+D. Ouattara 1+ foul won (won in 13/15)
+J. Anthony 1+ foul won (won in 6/7)
+R. Muniz 1+ foul won (won in 6/7)
+I. Thiago 1+ foul won (won in 5/6)
+C. Bassey 2+ fouls won (won in 7/8)
+Fulham 3+ corners (won in 18/20)
+Brentford 3+ corners (won in 13/16)
+Brentford 9+ shots (won in 16/20)
+
 Ipswich Town vs Newcastle ⚫ - 3:00pm
 
 D. Burn 1+ shots (won in 6/7)
@@ -27,7 +48,6 @@ L. Hall 2+ fouls won (won in 6/7)
 Newcastle 3+ corners (won in 15/18)
 Ipswich Town 10+ shots (won in 5/6)
 Newcastle 4+ corners (won in 14/17)
-Newcastle 3+ SOT (won in 4/5)
 
 🔴 Liverpool vs Leeds ⚪ - 3:00pm
 
@@ -51,34 +71,12 @@ G. Gudmundsson 1+ foul won (won in 11/13)
 F. Wirtz 1+ foul won (won in 5/6)
 J. Bogle 1+ foul won (won in 14/17)
 M. Kerkez 2+ fouls won (won in 7/8)
-Leeds 9+ shots (won in 19/20)
 Liverpool 3+ corners (won in 19/20)
 Liverpool 3+ SOT (won in 18/20)
 Liverpool 14+ shots (won in 5/6)
 Liverpool 7+ corners (won in 5/6)
 Liverpool 4+ corners (won in 9/11)
 Leeds 3+ corners (won in 13/16)
-
-⚪ Fulham vs Brentford 🔴 - 3:00pm
-
-K. Lewis-Potter 1+ shots (won in 18/20)
-R. Muniz SOT (won in 5/6)
-S. Charles 1+ foul committed (won in 7/8)
-R. Muniz 1+ foul committed (won in 6/7)
-J. Anthony 1+ foul committed (won in 5/6)
-D. Affengruber 1+ foul committed (won in 9/11)
-T. Castagne 1+ foul committed (won in 9/11)
-C. Bassey 1+ foul committed (won in 12/15)
-I. Thiago 1+ foul committed (won in 8/10)
-C. Bassey 1+ foul won (won in 18/20)
-D. Ouattara 1+ foul won (won in 13/15)
-J. Anthony 1+ foul won (won in 6/7)
-R. Muniz 1+ foul won (won in 6/7)
-I. Thiago 1+ foul won (won in 5/6)
-C. Bassey 2+ fouls won (won in 7/8)
-Fulham 3+ corners (won in 18/20)
-Brentford 3+ corners (won in 13/16)
-Brentford 10+ shots (won in 16/20)
 
 🔵 Man City vs Chelsea 🔵 - 5:30pm
 
@@ -101,7 +99,7 @@ E. Anderson 2+ fouls won (won in 12/13)
 R. Lavia 2+ fouls won (won in 5/6)
 Man City 3+ corners (won in 19/20)
 Man City 4+ corners (won in 18/20)
-Man City 14+ shots (won in 16/20)
+Man City 13+ shots (won in 17/20)
 Man City 4+ SOT (won in 16/20)
 Man City 5+ corners (won in 16/20)
 
