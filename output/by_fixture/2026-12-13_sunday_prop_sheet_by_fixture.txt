@@ -2,21 +2,6 @@ Todays Premier League stat list by fixture. All data driven based on recent form
 
 If you find this useful please leave a like and remember to bookmark 🔖
 
-🔴 Sunderland vs Nottm Forest 🔴 - 2:00pm
-
-Murillo 1+ shots (won in 11/13)
-M. Gibbs-White 2+ shots (won in 14/17)
-I. Jesus 1+ foul committed (won in 9/10)
-C. Rigg 1+ foul committed (won in 5/6)
-N. Williams 1+ foul committed (won in 5/6)
-T. Hume 1+ foul committed (won in 9/11)
-N. Sadiki 1+ foul committed (won in 16/20)
-D. Muñoz 1+ foul committed (won in 8/10)
-T. Hume 1+ foul won (won in 5/6)
-I. Jesus 1+ foul won (won in 8/10)
-Nottm Forest 11+ shots (won in 16/20)
-Nottm Forest 3+ corners (won in 8/10)
-
 🔴 Arsenal vs Bournemouth 🔴 - 2:00pm
 
 M. Tavernier SOT (won in 9/11)
@@ -69,6 +54,21 @@ Brighton 15+ shots (won in 13/16)
 Everton 4+ corners (won in 12/15)
 Brighton 4+ corners (won in 4/5)
 
+🔴 Sunderland vs Nottm Forest 🔴 - 2:00pm
+
+Murillo 1+ shots (won in 11/13)
+M. Gibbs-White 2+ shots (won in 14/17)
+I. Jesus 1+ foul committed (won in 9/10)
+C. Rigg 1+ foul committed (won in 5/6)
+N. Williams 1+ foul committed (won in 5/6)
+T. Hume 1+ foul committed (won in 9/11)
+N. Sadiki 1+ foul committed (won in 16/20)
+D. Muñoz 1+ foul committed (won in 8/10)
+T. Hume 1+ foul won (won in 5/6)
+I. Jesus 1+ foul won (won in 8/10)
+Nottm Forest 12+ shots (won in 14/17)
+Nottm Forest 3+ corners (won in 8/10)
+
 Coventry City vs Aston Villa 🟣 - 4:30pm
 
 P. Torres 1+ shots (won in 6/7)
@@ -86,6 +86,7 @@ J. Rudoni 1+ foul won (won in 10/12)
 M. Ewijk 1+ foul won (won in 8/10)
 Aston Villa 4+ corners (won in 7/8)
 Coventry City 3+ corners (won in 7/8)
+Coventry City 10+ shots (won in 11/13)
 Aston Villa 3+ SOT (won in 10/12)
 Aston Villa 7+ corners (won in 5/6)
 Aston Villa 13+ shots (won in 8/10)
@@ -110,6 +111,7 @@ Y. Tielemans 2+ fouls won (won in 5/6)
 Man Utd 3+ corners (won in 19/20)
 Man Utd 3+ SOT (won in 18/20)
 Man Utd 4+ corners (won in 9/11)
+Man Utd 13+ shots (won in 4/5)
 
 Make sure you bookmark for later 🔖
 

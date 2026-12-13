@@ -1,0 +1,66 @@
+As usual I've collated todays Premier League 1+ (100% hit-rates) and 2+ (80% hit-rates) player stats based on their last 5 games.
+
+Leave a like if you find these useful.
+
+📊1+ Shots on Target in ≥5/5📊
+- M. Tavernier (Bournemouth) = 2, 2, 1, 1, 2
+- R. Muniz (Fulham) = 1, 1, 1, 1, 2
+- D. Szoboszlai (Liverpool) = 1, 1, 1, 1, 3
+- F. Wirtz (Liverpool) = 2, 1, 2, 2, 1
+- E. Haaland (Man City) = 3, 1, 1, 2, 1
+
+📊1+ Fouls Drawn in ≥5/5📊
+- A. Scott (Bournemouth) = 4, 6, 5, 3, 5
+- D. Ouattara (Brentford) = 2, 2, 3, 5, 1
+- V. Torp (Coventry City) = 2, 4, 1, 1, 1
+- Y. Gboho (Coventry City) = 2, 1, 2, 3, 2
+- J. Bogle (Leeds) = 4, 4, 1, 1, 3
+- C. Gakpo (Liverpool) = 2, 1, 1, 2, 1
+- F. Wirtz (Liverpool) = 2, 1, 2, 1, 1
+- M. Kerkez (Liverpool) = 2, 2, 2, 2, 3
+- A. Bouaddi (Man City) = 1, 1, 1, 3, 1
+- E. Anderson (Man City) = 2, 2, 2, 2, 3
+- E. Fernández (Man City) = 1, 1, 2, 5, 4
+- J. Ramsey (Newcastle) = 2, 2, 1, 3, 1
+
+📊1+ Fouls Committed in ≥5/5📊
+- Rayan (Bournemouth) = 1, 2, 1, 1, 1
+- T. Adams (Bournemouth) = 1, 1, 1, 1, 1
+- J. Anthony (Brentford) = 1, 2, 1, 1, 2
+- Y. Gboho (Coventry City) = 1, 1, 1, 1, 1
+- C. Palacios (Fulham) = 1, 1, 1, 2, 2
+- S. Charles (Fulham) = 2, 2, 1, 1, 2
+- M. Crooks (Hull City) = 3, 1, 1, 3, 2
+- J. Bogle (Leeds) = 2, 3, 2, 4, 3
+- C. Gakpo (Liverpool) = 2, 2, 1, 2, 2
+- M. Kerkez (Liverpool) = 2, 3, 1, 2, 1
+- V. Muñoz (Liverpool) = 2, 2, 1, 1, 2
+- D. Burn (Newcastle) = 1, 3, 3, 1, 1
+- Joelinton (Newcastle) = 2, 2, 1, 3, 4
+- L. Miley (Newcastle) = 2, 1, 2, 1, 1
+- S. Tonali (Spurs) = 2, 2, 2, 2, 1
+
+📊2+ Shots in ≥4/5📊
+- M. Tavernier (Bournemouth) = 5, 3, 2, 1, 2
+- Rayan (Bournemouth) = 2, 2, 3, 5, 1
+- K. Lewis-Potter (Brentford) = 1, 3, 3, 2, 7
+- B. Thomas-Asante (Coventry City) = 2, 6, 3, 2, 1
+- R. Muniz (Fulham) = 5, 3, 1, 2, 3
+- D. Calvert-Lewin (Leeds) = 2, 4, 0, 2, 6
+- F. Wirtz (Liverpool) = 4, 1, 2, 4, 2
+- J. Maddison (Spurs) = 2, 3, 4, 0, 2
+
+📊2+ Fouls Committed in ≥4/5📊
+- J. Kluivert (Bournemouth) = 0, 2, 2, 2, 5
+- J. Bogle (Leeds) = 2, 3, 2, 4, 3
+- C. Gakpo (Liverpool) = 2, 2, 1, 2, 2
+- Joelinton (Newcastle) = 2, 2, 1, 3, 4
+- S. Tonali (Spurs) = 2, 2, 2, 2, 1
+
+📊2+ Fouls Drawn in ≥4/5📊
+- A. Scott (Bournemouth) = 4, 6, 5, 3, 5
+- D. Ouattara (Brentford) = 2, 2, 3, 5, 1
+- Y. Gboho (Coventry City) = 2, 1, 2, 3, 2
+- M. Kerkez (Liverpool) = 2, 2, 2, 2, 3
+- E. Anderson (Man City) = 2, 2, 2, 2, 3
+- L. Hall (Newcastle) = 3, 2, 0, 3, 2
