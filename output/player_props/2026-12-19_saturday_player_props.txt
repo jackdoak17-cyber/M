@@ -22,13 +22,15 @@ Leave a like if you find these useful.
 - E. Anderson (Man City) = 2, 2, 2, 2, 3
 - E. Fernández (Man City) = 1, 1, 2, 5, 4
 - J. Ramsey (Newcastle) = 2, 2, 1, 3, 1
+- D. Solanke (Spurs) = 3, 1, 1, 1, 1
 
 📊1+ Fouls Committed in ≥5/5📊
 - T. Adams (Bournemouth) = 3, 1, 1, 1, 1
 - J. Anthony (Brentford) = 1, 2, 1, 1, 2
 - C. Palacios (Fulham) = 1, 1, 1, 2, 2
 - S. Charles (Fulham) = 2, 2, 1, 1, 2
-- M. Crooks (Hull City) = 3, 1, 1, 3, 2
+- L. Gourna-Douath (Hull City) = 1, 1, 2, 2, 1
+- M. Crooks (Hull City) = 3, 3, 1, 1, 3
 - J. Bogle (Leeds) = 2, 3, 2, 4, 3
 - C. Gakpo (Liverpool) = 2, 2, 1, 2, 2
 - M. Kerkez (Liverpool) = 2, 3, 1, 2, 1
@@ -36,24 +38,23 @@ Leave a like if you find these useful.
 - D. Burn (Newcastle) = 1, 3, 3, 1, 1
 - Joelinton (Newcastle) = 2, 2, 1, 3, 4
 - L. Miley (Newcastle) = 2, 1, 2, 1, 1
-- S. Tonali (Spurs) = 2, 2, 2, 2, 1
+- P. Porro (Spurs) = 2, 3, 1, 1, 3
 
 📊2+ Shots in ≥4/5📊
 - Rayan (Bournemouth) = 4, 2, 2, 3, 5
 - K. Lewis-Potter (Brentford) = 1, 3, 3, 2, 7
 - B. Thomas-Asante (Coventry City) = 3, 2, 6, 3, 2
 - V. Torp (Coventry City) = 2, 2, 3, 1, 3
-- R. Muniz (Fulham) = 5, 3, 1, 2, 3
+- R. Muniz (Fulham) = 4, 3, 1, 2, 3
 - D. Calvert-Lewin (Leeds) = 2, 4, 0, 2, 6
 - F. Wirtz (Liverpool) = 4, 1, 2, 4, 2
-- J. Maddison (Spurs) = 2, 3, 4, 0, 2
+- J. Maddison (Spurs) = 3, 2, 3, 4, 0
 
 📊2+ Fouls Committed in ≥4/5📊
 - J. Kluivert (Bournemouth) = 2, 0, 2, 2, 2
 - J. Bogle (Leeds) = 2, 3, 2, 4, 3
 - C. Gakpo (Liverpool) = 2, 2, 1, 2, 2
 - Joelinton (Newcastle) = 2, 2, 1, 3, 4
-- S. Tonali (Spurs) = 2, 2, 2, 2, 1
 
 📊2+ Fouls Drawn in ≥4/5📊
 - A. Scott (Bournemouth) = 1, 4, 6, 5, 3
