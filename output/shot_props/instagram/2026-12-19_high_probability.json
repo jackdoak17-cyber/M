@@ -1,0 +1,803 @@
+{
+  "version": 1,
+  "channel": "instagram",
+  "format": "carousel",
+  "source": "shot_props",
+  "post_type": "high_probability",
+  "generated_at": "2026-12-18T20:31:12+00:00",
+  "scheduled_for": "2026-12-19",
+  "source_target_date": "2026-12-19",
+  "fixture_dates": [
+    "2026-12-19"
+  ],
+  "title": "\ud83d\udcca Today's High Probability Stats & Odds List \ud83d\udd12",
+  "intro": "Players hitting 1+, 2+ shots and 1+ SOT in 90%+ of recent games (min n=7) with odds >1.30 \u2014 any value here?",
+  "odds_source": "Bet365",
+  "thresholds": {
+    "min_hit_pct": 0.9,
+    "min_odds": 1.3,
+    "min_starts": 7
+  },
+  "counts": {
+    "total_rows": 16,
+    "by_section": {
+      "1+ Shot": 8,
+      "2+ Shots": 5,
+      "1+ SOT": 3
+    }
+  },
+  "sections": {
+    "by_section": {
+      "1+ Shot": [
+        {
+          "id": "19732574:465803:1+ Shot:1",
+          "player_id": 465803,
+          "player_name": "Gabriel Suazo",
+          "team_id": 676,
+          "team_name": "Sevilla",
+          "fixture_id": 19732574,
+          "fixture_label": "Sevilla vs Racing Santander",
+          "league_id": 564,
+          "league_name": "La Liga",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.5,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.50",
+            "summary": "Gabriel Suazo (Sevilla) won in 7/7 @1.50"
+          }
+        },
+        {
+          "id": "19713462:12036865:1+ Shot:1",
+          "player_id": 12036865,
+          "player_name": "Lucas Da Cunha",
+          "team_id": 268,
+          "team_name": "Como",
+          "fixture_id": 19713462,
+          "fixture_label": "AC Milan vs Como",
+          "league_id": 384,
+          "league_name": "Serie A",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 13,
+          "sample": 14,
+          "hit_rate": 0.9286,
+          "odds": 1.33,
+          "display": {
+            "rate": "13/14",
+            "odds": "@1.33",
+            "summary": "Lucas Da Cunha (Como) won in 13/14 @1.33"
+          }
+        },
+        {
+          "id": "19728908:339122:1+ Shot:1",
+          "player_id": 339122,
+          "player_name": "Harry Darling",
+          "team_id": 33,
+          "team_name": "Norwich City",
+          "fixture_id": 19728908,
+          "fixture_label": "Norwich City vs Wolverhampton Wanderers",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.83,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.83",
+            "summary": "Harry Darling (Norwich City) won in 11/12 @1.83"
+          }
+        },
+        {
+          "id": "19728908:80902:1+ Shot:1",
+          "player_id": 80902,
+          "player_name": "Ladislav Krejci",
+          "team_id": 29,
+          "team_name": "Wolverhampton Wanderers",
+          "fixture_id": 19728908,
+          "fixture_label": "Norwich City vs Wolverhampton Wanderers",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.61,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.61",
+            "summary": "Ladislav Krejci (Wolverhampton Wanderers) won in 11/12 @1.61"
+          }
+        },
+        {
+          "id": "19728910:8018:1+ Shot:1",
+          "player_id": 8018,
+          "player_name": "Callum Brittain",
+          "team_id": 7,
+          "team_name": "Middlesbrough",
+          "fixture_id": 19728910,
+          "fixture_label": "Middlesbrough vs Portsmouth",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.57,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.57",
+            "summary": "Callum Brittain (Middlesbrough) won in 11/12 @1.57"
+          }
+        },
+        {
+          "id": "19735076:37627017:1+ Shot:1",
+          "player_id": 37627017,
+          "player_name": "Santiago Casta\u00f1eda",
+          "team_id": 2642,
+          "team_name": "Paderborn",
+          "fixture_id": 19735076,
+          "fixture_label": "FC Augsburg vs Paderborn",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.33,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.33",
+            "summary": "Santiago Casta\u00f1eda (Paderborn) won in 11/12 @1.33"
+          }
+        },
+        {
+          "id": "19713460:14337998:1+ Shot:1",
+          "player_id": 14337998,
+          "player_name": "Enrico Delprato",
+          "team_id": 398,
+          "team_name": "Parma",
+          "fixture_id": 19713460,
+          "fixture_label": "Sassuolo vs Parma",
+          "league_id": 384,
+          "league_name": "Serie A",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.5,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.50",
+            "summary": "Enrico Delprato (Parma) won in 9/10 @1.50"
+          }
+        },
+        {
+          "id": "19732576:188626:1+ Shot:1",
+          "player_id": 188626,
+          "player_name": "Lucas Torr\u00f3",
+          "team_id": 459,
+          "team_name": "Osasuna",
+          "fixture_id": 19732576,
+          "fixture_label": "Osasuna vs Villarreal",
+          "league_id": 564,
+          "league_name": "La Liga",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.5,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.50",
+            "summary": "Lucas Torr\u00f3 (Osasuna) won in 9/10 @1.50"
+          }
+        }
+      ],
+      "2+ Shots": [
+        {
+          "id": "19735079:6306127:2+ Shots:2",
+          "player_id": 6306127,
+          "player_name": "Felix Nmecha",
+          "team_id": 68,
+          "team_name": "Borussia Dortmund",
+          "fixture_id": 19735079,
+          "fixture_label": "RB Leipzig vs Borussia Dortmund",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.61,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.61",
+            "summary": "Felix Nmecha (Borussia Dortmund) won in 7/7 @1.61"
+          }
+        },
+        {
+          "id": "19728905:37588236:2+ Shots:2",
+          "player_id": 37588236,
+          "player_name": "Iker Bravo",
+          "team_id": 25,
+          "team_name": "Watford",
+          "fixture_id": 19728905,
+          "fixture_label": "Watford vs Bolton Wanderers",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.4,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.40",
+            "summary": "Iker Bravo (Watford) won in 7/7 @1.40"
+          }
+        },
+        {
+          "id": "19713462:3188026:2+ Shots:2",
+          "player_id": 3188026,
+          "player_name": "Anastasios Douvikas",
+          "team_id": 268,
+          "team_name": "Como",
+          "fixture_id": 19713462,
+          "fixture_label": "AC Milan vs Como",
+          "league_id": 384,
+          "league_name": "Serie A",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 15,
+          "sample": 16,
+          "hit_rate": 0.9375,
+          "odds": 1.4,
+          "display": {
+            "rate": "15/16",
+            "odds": "@1.40",
+            "summary": "Anastasios Douvikas (Como) won in 15/16 @1.40"
+          }
+        },
+        {
+          "id": "19728908:2951:2+ Shots:2",
+          "player_id": 2951,
+          "player_name": "Adam Armstrong",
+          "team_id": 29,
+          "team_name": "Wolverhampton Wanderers",
+          "fixture_id": 19728908,
+          "fixture_label": "Norwich City vs Wolverhampton Wanderers",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 12,
+          "sample": 13,
+          "hit_rate": 0.9231,
+          "odds": 1.4,
+          "display": {
+            "rate": "12/13",
+            "odds": "@1.40",
+            "summary": "Adam Armstrong (Wolverhampton Wanderers) won in 12/13 @1.40"
+          }
+        },
+        {
+          "id": "19728913:24081649:2+ Shots:2",
+          "player_id": 24081649,
+          "player_name": "Rubin Colwill",
+          "team_id": 69,
+          "team_name": "Cardiff City",
+          "fixture_id": 19728913,
+          "fixture_label": "Bristol City vs Cardiff City",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.61,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.61",
+            "summary": "Rubin Colwill (Cardiff City) won in 9/10 @1.61"
+          }
+        }
+      ],
+      "1+ SOT": [
+        {
+          "id": "19735072:37649995:1+ SOT:1",
+          "player_id": 37649995,
+          "player_name": "Francis Onyeka",
+          "team_id": 3588,
+          "team_name": "Elversberg",
+          "fixture_id": 19735072,
+          "fixture_label": "Elversberg vs Hamburger SV",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.33,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.33",
+            "summary": "Francis Onyeka (Elversberg) won in 7/7 @1.33"
+          }
+        },
+        {
+          "id": "19732576:96656:1+ SOT:1",
+          "player_id": 96656,
+          "player_name": "Nicolas P\u00e9p\u00e9",
+          "team_id": 3477,
+          "team_name": "Villarreal",
+          "fixture_id": 19732576,
+          "fixture_label": "Osasuna vs Villarreal",
+          "league_id": 564,
+          "league_name": "La Liga",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.5,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.50",
+            "summary": "Nicolas P\u00e9p\u00e9 (Villarreal) won in 11/12 @1.50"
+          }
+        },
+        {
+          "id": "19735075:35218:1+ SOT:1",
+          "player_id": 35218,
+          "player_name": "Phillip Tietz",
+          "team_id": 794,
+          "team_name": "FSV Mainz 05",
+          "fixture_id": 19735075,
+          "fixture_label": "FSV Mainz 05 vs FC K\u00f6ln",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.44,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.44",
+            "summary": "Phillip Tietz (FSV Mainz 05) won in 11/12 @1.44"
+          }
+        }
+      ]
+    }
+  },
+  "caption": "\ud83d\udcca Today's High Probability Stats & Odds List \ud83d\udd12\n\nFixtures: Sat 19 Dec 2026\n90%+ HIT RATE \u00b7 ODDS >1.30 \u00b7 MIN N=7\n\nIncluded sections:\n\u2022 1+ Shot: 8\n\u2022 2+ Shots: 5\n\u2022 1+ SOT: 3\n\nStarter-only sample (bench appearances excluded).\nPlayers can appear in multiple sections.\nAll odds Bet365.\n#ShotProps #FootballStats #HighProbability",
+  "slides": [
+    {
+      "slide_type": "cover",
+      "post_badge": "High Probability List",
+      "title_words": {
+        "primary": "HIGH",
+        "accent": "PROBABILITY"
+      },
+      "title": "\ud83d\udcca Today's High Probability Stats & Odds List \ud83d\udd12",
+      "intro": "Players hitting 1+, 2+ shots and 1+ SOT in 90%+ of recent games (min n=7) with odds >1.30 \u2014 any value here?",
+      "threshold_bar": "90%+ HIT RATE \u00b7 ODDS >1.30 \u00b7 MIN N=7",
+      "fixture_window": "Sat 19 Dec 2026",
+      "stats": {
+        "total_players": 16,
+        "stat_types": 3,
+        "hit_rate_threshold_pct": 90
+      },
+      "slide_number": 1,
+      "slide_count": 4
+    },
+    {
+      "slide_type": "section",
+      "section_label": "1+ Shot",
+      "section_page": 1,
+      "section_pages": 1,
+      "rows": [
+        {
+          "id": "19732574:465803:1+ Shot:1",
+          "player_id": 465803,
+          "player_name": "Gabriel Suazo",
+          "team_id": 676,
+          "team_name": "Sevilla",
+          "fixture_id": 19732574,
+          "fixture_label": "Sevilla vs Racing Santander",
+          "league_id": 564,
+          "league_name": "La Liga",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.5,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.50",
+            "summary": "Gabriel Suazo (Sevilla) won in 7/7 @1.50"
+          }
+        },
+        {
+          "id": "19713462:12036865:1+ Shot:1",
+          "player_id": 12036865,
+          "player_name": "Lucas Da Cunha",
+          "team_id": 268,
+          "team_name": "Como",
+          "fixture_id": 19713462,
+          "fixture_label": "AC Milan vs Como",
+          "league_id": 384,
+          "league_name": "Serie A",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 13,
+          "sample": 14,
+          "hit_rate": 0.9286,
+          "odds": 1.33,
+          "display": {
+            "rate": "13/14",
+            "odds": "@1.33",
+            "summary": "Lucas Da Cunha (Como) won in 13/14 @1.33"
+          }
+        },
+        {
+          "id": "19728908:339122:1+ Shot:1",
+          "player_id": 339122,
+          "player_name": "Harry Darling",
+          "team_id": 33,
+          "team_name": "Norwich City",
+          "fixture_id": 19728908,
+          "fixture_label": "Norwich City vs Wolverhampton Wanderers",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.83,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.83",
+            "summary": "Harry Darling (Norwich City) won in 11/12 @1.83"
+          }
+        },
+        {
+          "id": "19728908:80902:1+ Shot:1",
+          "player_id": 80902,
+          "player_name": "Ladislav Krejci",
+          "team_id": 29,
+          "team_name": "Wolverhampton Wanderers",
+          "fixture_id": 19728908,
+          "fixture_label": "Norwich City vs Wolverhampton Wanderers",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.61,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.61",
+            "summary": "Ladislav Krejci (Wolverhampton Wanderers) won in 11/12 @1.61"
+          }
+        },
+        {
+          "id": "19728910:8018:1+ Shot:1",
+          "player_id": 8018,
+          "player_name": "Callum Brittain",
+          "team_id": 7,
+          "team_name": "Middlesbrough",
+          "fixture_id": 19728910,
+          "fixture_label": "Middlesbrough vs Portsmouth",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.57,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.57",
+            "summary": "Callum Brittain (Middlesbrough) won in 11/12 @1.57"
+          }
+        },
+        {
+          "id": "19735076:37627017:1+ Shot:1",
+          "player_id": 37627017,
+          "player_name": "Santiago Casta\u00f1eda",
+          "team_id": 2642,
+          "team_name": "Paderborn",
+          "fixture_id": 19735076,
+          "fixture_label": "FC Augsburg vs Paderborn",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.33,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.33",
+            "summary": "Santiago Casta\u00f1eda (Paderborn) won in 11/12 @1.33"
+          }
+        },
+        {
+          "id": "19713460:14337998:1+ Shot:1",
+          "player_id": 14337998,
+          "player_name": "Enrico Delprato",
+          "team_id": 398,
+          "team_name": "Parma",
+          "fixture_id": 19713460,
+          "fixture_label": "Sassuolo vs Parma",
+          "league_id": 384,
+          "league_name": "Serie A",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.5,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.50",
+            "summary": "Enrico Delprato (Parma) won in 9/10 @1.50"
+          }
+        },
+        {
+          "id": "19732576:188626:1+ Shot:1",
+          "player_id": 188626,
+          "player_name": "Lucas Torr\u00f3",
+          "team_id": 459,
+          "team_name": "Osasuna",
+          "fixture_id": 19732576,
+          "fixture_label": "Osasuna vs Villarreal",
+          "league_id": 564,
+          "league_name": "La Liga",
+          "stat_label": "1+ Shot",
+          "threshold": 1,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.5,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.50",
+            "summary": "Lucas Torr\u00f3 (Osasuna) won in 9/10 @1.50"
+          }
+        }
+      ],
+      "section_total_rows": 8,
+      "slide_number": 2,
+      "slide_count": 4
+    },
+    {
+      "slide_type": "section",
+      "section_label": "2+ Shots",
+      "section_page": 1,
+      "section_pages": 1,
+      "rows": [
+        {
+          "id": "19735079:6306127:2+ Shots:2",
+          "player_id": 6306127,
+          "player_name": "Felix Nmecha",
+          "team_id": 68,
+          "team_name": "Borussia Dortmund",
+          "fixture_id": 19735079,
+          "fixture_label": "RB Leipzig vs Borussia Dortmund",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.61,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.61",
+            "summary": "Felix Nmecha (Borussia Dortmund) won in 7/7 @1.61"
+          }
+        },
+        {
+          "id": "19728905:37588236:2+ Shots:2",
+          "player_id": 37588236,
+          "player_name": "Iker Bravo",
+          "team_id": 25,
+          "team_name": "Watford",
+          "fixture_id": 19728905,
+          "fixture_label": "Watford vs Bolton Wanderers",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.4,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.40",
+            "summary": "Iker Bravo (Watford) won in 7/7 @1.40"
+          }
+        },
+        {
+          "id": "19713462:3188026:2+ Shots:2",
+          "player_id": 3188026,
+          "player_name": "Anastasios Douvikas",
+          "team_id": 268,
+          "team_name": "Como",
+          "fixture_id": 19713462,
+          "fixture_label": "AC Milan vs Como",
+          "league_id": 384,
+          "league_name": "Serie A",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 15,
+          "sample": 16,
+          "hit_rate": 0.9375,
+          "odds": 1.4,
+          "display": {
+            "rate": "15/16",
+            "odds": "@1.40",
+            "summary": "Anastasios Douvikas (Como) won in 15/16 @1.40"
+          }
+        },
+        {
+          "id": "19728908:2951:2+ Shots:2",
+          "player_id": 2951,
+          "player_name": "Adam Armstrong",
+          "team_id": 29,
+          "team_name": "Wolverhampton Wanderers",
+          "fixture_id": 19728908,
+          "fixture_label": "Norwich City vs Wolverhampton Wanderers",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 12,
+          "sample": 13,
+          "hit_rate": 0.9231,
+          "odds": 1.4,
+          "display": {
+            "rate": "12/13",
+            "odds": "@1.40",
+            "summary": "Adam Armstrong (Wolverhampton Wanderers) won in 12/13 @1.40"
+          }
+        },
+        {
+          "id": "19728913:24081649:2+ Shots:2",
+          "player_id": 24081649,
+          "player_name": "Rubin Colwill",
+          "team_id": 69,
+          "team_name": "Cardiff City",
+          "fixture_id": 19728913,
+          "fixture_label": "Bristol City vs Cardiff City",
+          "league_id": 9,
+          "league_name": "Championship",
+          "stat_label": "2+ Shots",
+          "threshold": 2,
+          "hits": 9,
+          "sample": 10,
+          "hit_rate": 0.9,
+          "odds": 1.61,
+          "display": {
+            "rate": "9/10",
+            "odds": "@1.61",
+            "summary": "Rubin Colwill (Cardiff City) won in 9/10 @1.61"
+          }
+        }
+      ],
+      "section_total_rows": 5,
+      "slide_number": 3,
+      "slide_count": 4
+    },
+    {
+      "slide_type": "section",
+      "section_label": "1+ SOT",
+      "section_page": 1,
+      "section_pages": 1,
+      "rows": [
+        {
+          "id": "19735072:37649995:1+ SOT:1",
+          "player_id": 37649995,
+          "player_name": "Francis Onyeka",
+          "team_id": 3588,
+          "team_name": "Elversberg",
+          "fixture_id": 19735072,
+          "fixture_label": "Elversberg vs Hamburger SV",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 7,
+          "sample": 7,
+          "hit_rate": 1.0,
+          "odds": 1.33,
+          "display": {
+            "rate": "7/7",
+            "odds": "@1.33",
+            "summary": "Francis Onyeka (Elversberg) won in 7/7 @1.33"
+          }
+        },
+        {
+          "id": "19732576:96656:1+ SOT:1",
+          "player_id": 96656,
+          "player_name": "Nicolas P\u00e9p\u00e9",
+          "team_id": 3477,
+          "team_name": "Villarreal",
+          "fixture_id": 19732576,
+          "fixture_label": "Osasuna vs Villarreal",
+          "league_id": 564,
+          "league_name": "La Liga",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.5,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.50",
+            "summary": "Nicolas P\u00e9p\u00e9 (Villarreal) won in 11/12 @1.50"
+          }
+        },
+        {
+          "id": "19735075:35218:1+ SOT:1",
+          "player_id": 35218,
+          "player_name": "Phillip Tietz",
+          "team_id": 794,
+          "team_name": "FSV Mainz 05",
+          "fixture_id": 19735075,
+          "fixture_label": "FSV Mainz 05 vs FC K\u00f6ln",
+          "league_id": 82,
+          "league_name": "Bundesliga",
+          "stat_label": "1+ SOT",
+          "threshold": 1,
+          "hits": 11,
+          "sample": 12,
+          "hit_rate": 0.9167,
+          "odds": 1.44,
+          "display": {
+            "rate": "11/12",
+            "odds": "@1.44",
+            "summary": "Phillip Tietz (FSV Mainz 05) won in 11/12 @1.44"
+          }
+        }
+      ],
+      "section_total_rows": 3,
+      "slide_number": 4,
+      "slide_count": 4
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "issues": []
+  },
+  "content_fingerprint": "4f383383bd6ec1d84b238db47ed6bc6bbb257f7720ec442243558fd62af60863"
+}
