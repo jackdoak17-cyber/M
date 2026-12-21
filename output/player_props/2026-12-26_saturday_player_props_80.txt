@@ -8,8 +8,12 @@ Leave a like if you find these useful.
 - I. Thiago (Brentford) = 2, 2, 3, 1, 2
 - J. Anthony (Brentford) = 3, 6, 2, 1, 3
 - K. Lewis-Potter (Brentford) = 3, 1, 3, 3, 2
-- D. Gómez (Brighton) = 0, 2, 2, 3, 5
-- K. Dewsbury-Hall (Everton) = 0, 2, 4, 3, 2
+- C. Kostoulas (Brighton) = 3, 4, 2, 3, 0
+- D. Gómez (Brighton) = 5, 2, 2, 3, 5
+- J. Hinshelwood (Brighton) = 6, 4, 2, 3, 0
+- M. Cuyper (Brighton) = 4, 3, 3, 1, 3
+- P. Groß (Brighton) = 2, 3, 2, 1, 4
+- K. Dewsbury-Hall (Everton) = 2, 2, 4, 3, 2
 - M. Belloumi (Hull City) = 4, 3, 2, 3, 1
 - D. Calvert-Lewin (Leeds) = 5, 2, 4, 0, 2
 - A. Allister (Liverpool) = 4, 0, 4, 2, 3
@@ -19,7 +23,7 @@ Leave a like if you find these useful.
 📊2+ Fouls Committed in ≥4/5📊
 - J. Bogle (Leeds) = 0, 2, 3, 2, 4
 - E. Fernández (Man City) = 2, 2, 0, 2, 4
-- J. Ahoka (Sunderland) = 0, 2, 3, 2, 2
+- J. Ahoka (Sunderland) = 2, 2, 3, 2, 2
 - M. Fernandes (Spurs) = 2, 4, 3, 0, 2
 - S. Tonali (Spurs) = 1, 2, 2, 2, 2
 
@@ -32,4 +36,5 @@ Leave a like if you find these useful.
 - M. Kerkez (Liverpool) = 1, 2, 2, 2, 2
 - E. Anderson (Man City) = 1, 2, 2, 2, 2
 - L. Hall (Newcastle) = 2, 3, 2, 0, 3
+- R. Mandava (Sunderland) = 2, 2, 0, 2, 3
 - M. Kudus (Spurs) = 2, 3, 2, 2, 1
