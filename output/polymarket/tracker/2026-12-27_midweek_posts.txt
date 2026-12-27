@@ -2,4 +2,4 @@ No tracked market changes met the posting threshold.
 
 - Threshold: 0.5pp
 - Window: since last update
-- Generated: 2026-12-27T04:25:22Z
+- Generated: 2026-12-27T12:41:32Z
