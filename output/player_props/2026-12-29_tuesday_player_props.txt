@@ -3,34 +3,44 @@ As usual I've collated todays Premier League 1+ (100% hit-rates) and 2+ (80% hit
 Leave a like if you find these useful.
 
 📊1+ Shots on Target in ≥5/5📊
-- E. Haaland (Man City) = 2, 3, 1, 1, 2
+- C. Kostoulas (Brighton) = 2, 1, 1, 1, 2
+- E. Haaland (Man City) = 2, 2, 3, 1, 1
 
 📊1+ Fouls Drawn in ≥5/5📊
-- L. Gourna-Douath (Hull City) = 3, 2, 1, 2, 1
-- M. Belloumi (Hull City) = 1, 1, 1, 1, 2
+- J. Grealish (Everton) = 3, 4, 3, 5, 4
+- T. Dibling (Everton) = 1, 1, 1, 3, 1
+- L. Gourna-Douath (Hull City) = 2, 3, 2, 1, 2
 - D. Calvert-Lewin (Leeds) = 1, 2, 3, 2, 1
-- E. Anderson (Man City) = 1, 2, 2, 2, 2
-- E. Fernández (Man City) = 1, 1, 1, 2, 5
-- M. Guéhi (Man City) = 2, 1, 2, 1, 1
+- A. Bouaddi (Man City) = 2, 1, 1, 1, 3
+- E. Anderson (Man City) = 1, 1, 2, 2, 2
+- E. Fernández (Man City) = 3, 1, 1, 1, 2
+- J. Gvardiol (Man City) = 2, 1, 1, 1, 1
+- D. Udogie (Spurs) = 1, 1, 1, 1, 2
+- D. Solanke (Spurs) = 3, 1, 3, 1, 1
+- M. Fernandes (Spurs) = 1, 2, 1, 1, 1
+- M. Kudus (Spurs) = 2, 2, 3, 2, 2
 
 📊1+ Fouls Committed in ≥5/5📊
-- M. Crooks (Hull City) = 1, 3, 3, 1, 1
-- R. Dias (Man City) = 1, 2, 1, 2, 1
+- J. Gvardiol (Man City) = 4, 2, 5, 1, 1
+- R. Dias (Man City) = 1, 1, 2, 1, 2
+- D. Solanke (Spurs) = 3, 1, 2, 4, 1
+- P. Porro (Spurs) = 1, 2, 2, 3, 1
+- S. Tonali (Spurs) = 2, 1, 2, 2, 2
 
 📊2+ Shots in ≥4/5📊
-- C. Kostoulas (Brighton) = 0, 3, 4, 2, 3
+- C. Kostoulas (Brighton) = 4, 3, 4, 2, 3
 - D. Gómez (Brighton) = 0, 5, 2, 2, 3
-- J. Hinshelwood (Brighton) = 0, 6, 4, 2, 3
-- K. Dewsbury-Hall (Everton) = 0, 2, 2, 4, 3
-- M. Belloumi (Hull City) = 4, 3, 2, 3, 1
+- J. Hinshelwood (Brighton) = 3, 6, 4, 2, 3
+- K. Dewsbury-Hall (Everton) = 1, 2, 2, 4, 3
+- M. Belloumi (Hull City) = 2, 4, 3, 2, 3
 - H. Wilson (Leeds) = 2, 2, 3, 2, 0
-- J. Maddison (Spurs) = 0, 2, 3, 2, 3
+- J. Maddison (Spurs) = 3, 2, 3, 2, 3
 
 📊2+ Fouls Committed in ≥4/5📊
 - J. Bogle (Leeds) = 2, 0, 2, 3, 2
-- E. Fernández (Man City) = 2, 2, 0, 2, 4
+- S. Tonali (Spurs) = 2, 1, 2, 2, 2
 
 📊2+ Fouls Drawn in ≥4/5📊
-- J. Grealish (Everton) = 0, 4, 3, 5, 4
-- E. Anderson (Man City) = 1, 2, 2, 2, 2
-- M. Kudus (Spurs) = 0, 2, 3, 2, 2
+- J. Grealish (Everton) = 3, 4, 3, 5, 4
+- L. Gourna-Douath (Hull City) = 2, 3, 2, 1, 2
+- M. Kudus (Spurs) = 2, 2, 3, 2, 2
