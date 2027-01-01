@@ -8,7 +8,18 @@ const BOT_TOKEN =
   Deno.env.get('TELEGRAM_BOT_TOKEN') ?? Deno.env.get('ODDS_ANALYST_X_POST_BOT_TOKEN')
 const TELEGRAM_API = BOT_TOKEN ? `https://api.telegram.org/bot${BOT_TOKEN}` : ''
 
+// Telegram sends this header when setWebhook is called with a secret_token.
+// Fails closed: while the secret is unset, every request is rejected.
+const WEBHOOK_SECRET = Deno.env.get('TELEGRAM_WEBHOOK_SECRET') ?? ''
+
 Deno.serve(async (req) => {
+  if (
+    !WEBHOOK_SECRET ||
+    req.headers.get('x-telegram-bot-api-secret-token') !== WEBHOOK_SECRET
+  ) {
+    return new Response('forbidden', { status: 403 })
+  }
+
   if (req.method !== 'POST') {
     return new Response('ok', { status: 200 })
   }
